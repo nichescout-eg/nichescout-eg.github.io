@@ -1,0 +1,147 @@
+{
+ "snapshot_date": "2026-12-02",
+ "snapshot_time": "15:44 بتوقيت القاهرة",
+ "source": "amazon.com و amazon.eg (صفحات البحث العامة)",
+ "rows": [
+  {
+   "term": "water bottle with time marker",
+   "cat": "المطبخ",
+   "us": {
+    "units": 27900,
+    "badge_listings": 23,
+    "read": 24
+   },
+   "eg": {
+    "results": 899,
+    "floor": false,
+    "median_reviews": 33.0,
+    "max_reviews": 3307,
+    "over500": 5,
+    "read": 24,
+    "units": 1200,
+    "title_word": "500ml",
+    "title_word_share": 0.12
+   },
+   "meta": null,
+   "ali": null,
+   "links": {
+    "us": "https://www.amazon.com/s?k=water+bottle+with+time+marker",
+    "eg": "https://www.amazon.eg/s?language=en_AE&k=water+bottle+with+time+marker",
+    "meta": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=EG&media_type=all&q=water+bottle+with+time+marker",
+    "ali": "https://www.alibaba.com/trade/search?SearchText=water+bottle+with+time+marker"
+   }
+  },
+  {
+   "term": "phone tripod",
+   "cat": "موبايل وإلكترونيات",
+   "us": {
+    "units": 104000,
+    "badge_listings": 14,
+    "read": 16
+   },
+   "eg": {
+    "results": 1000,
+    "floor": true,
+    "median_reviews": 908.5,
+    "max_reviews": 37543,
+    "over500": 13,
+    "read": 24,
+    "units": 1900,
+    "title_word": "selfie",
+    "title_word_share": 0.08
+   },
+   "meta": null,
+   "ali": null,
+   "links": {
+    "us": "https://www.amazon.com/s?k=phone+tripod",
+    "eg": "https://www.amazon.eg/s?language=en_AE&k=phone+tripod",
+    "meta": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=EG&media_type=all&q=phone+tripod",
+    "ali": "https://www.alibaba.com/trade/search?SearchText=phone+tripod"
+   }
+  },
+  {
+   "term": "portable blender",
+   "cat": "المطبخ",
+   "us": {
+    "units": 56500,
+    "badge_listings": 15,
+    "read": 16
+   },
+   "eg": {
+    "results": 1000,
+    "floor": true,
+    "median_reviews": 181.5,
+    "max_reviews": 9867,
+    "over500": 8,
+    "read": 24,
+    "units": 1050,
+    "title_word": "portable",
+    "title_word_share": 0.25
+   },
+   "meta": null,
+   "ali": null,
+   "links": {
+    "us": "https://www.amazon.com/s?k=portable+blender",
+    "eg": "https://www.amazon.eg/s?language=en_AE&k=portable+blender",
+    "meta": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=EG&media_type=all&q=portable+blender",
+    "ali": "https://www.alibaba.com/trade/search?SearchText=portable+blender"
+   }
+  },
+  {
+   "term": "cable organizer",
+   "cat": "موبايل وإلكترونيات",
+   "us": {
+    "units": 89000,
+    "badge_listings": 16,
+    "read": 16
+   },
+   "eg": {
+    "results": 3000,
+    "floor": true,
+    "median_reviews": 254.0,
+    "max_reviews": 6825,
+    "over500": 10,
+    "read": 24,
+    "units": 1900,
+    "title_word": "travel",
+    "title_word_share": 0.08
+   },
+   "meta": null,
+   "ali": null,
+   "links": {
+    "us": "https://www.amazon.com/s?k=cable+organizer",
+    "eg": "https://www.amazon.eg/s?language=en_AE&k=cable+organizer",
+    "meta": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=EG&media_type=all&q=cable+organizer",
+    "ali": "https://www.alibaba.com/trade/search?SearchText=cable+organizer"
+   }
+  },
+  {
+   "term": "silicone spatula",
+   "cat": "المطبخ",
+   "us": {
+    "units": 87000,
+    "badge_listings": 22,
+    "read": 24
+   },
+   "eg": {
+    "results": 4000,
+    "floor": true,
+    "median_reviews": 73.0,
+    "max_reviews": 4843,
+    "over500": 7,
+    "read": 24,
+    "units": 2300,
+    "title_word": "silicone",
+    "title_word_share": 0.33
+   },
+   "meta": null,
+   "ali": null,
+   "links": {
+    "us": "https://www.amazon.com/s?k=silicone+spatula",
+    "eg": "https://www.amazon.eg/s?language=en_AE&k=silicone+spatula",
+    "meta": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=EG&media_type=all&q=silicone+spatula",
+    "ali": "https://www.alibaba.com/trade/search?SearchText=silicone+spatula"
+   }
+  }
+ ]
+}
