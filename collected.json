@@ -1,0 +1,207 @@
+{
+ "water bottle with time marker": {
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=water+bottle+with+time+marker",
+   "organic_listings_read": 24,
+   "listings_with_badge": 23,
+   "units_month_lower_bound": 27900,
+   "top_listing": {
+    "asin": "B08FXD5SNC",
+    "title": "AQUAFIT 1 Gallon Water Bottle with Time Marker",
+    "sponsored": false,
+    "price": "$23.74",
+    "rating": 4.5,
+    "reviews": 24502,
+    "bought_badge": 5000
+   },
+   "prices": [
+    "$23.74",
+    "$8.99",
+    "$8.99",
+    "$19.53",
+    "$14.43"
+   ],
+   "fetched_at": "2026-12-02 15:44"
+  },
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=water+bottle+with+time+marker",
+   "total_results": 899,
+   "total_is_floor": false,
+   "organic_listings_read": 24,
+   "median_reviews": 33.0,
+   "max_reviews": 3307,
+   "listings_over_500_reviews": 5,
+   "top_title_word": "500ml",
+   "top_title_word_share": 0.12,
+   "units_month_lower_bound": 1200,
+   "sponsored_on_page": 12,
+   "fetched_at": "2026-12-02 15:44"
+  }
+ },
+ "phone tripod": {
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=phone+tripod",
+   "organic_listings_read": 16,
+   "listings_with_badge": 14,
+   "units_month_lower_bound": 104000,
+   "top_listing": {
+    "asin": "B0DXFFY4YV",
+    "title": "71” Phone Tripod & Selfie Stick, Portable All in One Extendable Cell Phone Tripod Stand, with Wireless Remote Control for iPhone/Samsung/Android/Camera",
+    "sponsored": false,
+    "price": "$14.99",
+    "rating": 4.4,
+    "reviews": 6042,
+    "bought_badge": 10000
+   },
+   "prices": [
+    "$14.99",
+    "$21.59",
+    "$9.97",
+    "$19.99",
+    "$18.99"
+   ],
+   "fetched_at": "2026-12-02 15:44"
+  },
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=phone+tripod",
+   "total_results": 1000,
+   "total_is_floor": true,
+   "organic_listings_read": 24,
+   "median_reviews": 908.5,
+   "max_reviews": 37543,
+   "listings_over_500_reviews": 13,
+   "top_title_word": "selfie",
+   "top_title_word_share": 0.08,
+   "units_month_lower_bound": 1900,
+   "sponsored_on_page": 12,
+   "fetched_at": "2026-12-02 15:44"
+  }
+ },
+ "portable blender": {
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=portable+blender",
+   "organic_listings_read": 16,
+   "listings_with_badge": 15,
+   "units_month_lower_bound": 56500,
+   "top_listing": {
+    "asin": "B012T634SM",
+    "title": "magic bullet® Personal Blender, 22 oz Cup, 250 Watt, Silver, MBR-1101",
+    "sponsored": false,
+    "price": "$29.99",
+    "rating": 4.4,
+    "reviews": 121653,
+    "bought_badge": 20000
+   },
+   "prices": [
+    "$59.95",
+    "$58.99",
+    "$13.99",
+    "$58.99",
+    "$58.99"
+   ],
+   "fetched_at": "2026-12-02 15:44"
+  },
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=portable+blender",
+   "total_results": 1000,
+   "total_is_floor": true,
+   "organic_listings_read": 24,
+   "median_reviews": 181.5,
+   "max_reviews": 9867,
+   "listings_over_500_reviews": 8,
+   "top_title_word": "portable",
+   "top_title_word_share": 0.25,
+   "units_month_lower_bound": 1050,
+   "sponsored_on_page": 12,
+   "fetched_at": "2026-12-02 15:44"
+  }
+ },
+ "cable organizer": {
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=cable+organizer",
+   "organic_listings_read": 16,
+   "listings_with_badge": 16,
+   "units_month_lower_bound": 89000,
+   "top_listing": {
+    "asin": "B0B687J37D",
+    "title": "192 PCS Cable Management Kit 4 Wire Organizer Sleeve",
+    "sponsored": false,
+    "price": "$15.95",
+    "rating": 4.6,
+    "reviews": 6800,
+    "bought_badge": 10000
+   },
+   "prices": [
+    "$15.95",
+    "$6.58",
+    "$13.89",
+    "$37.99",
+    "$23.99"
+   ],
+   "fetched_at": "2026-12-02 15:44"
+  },
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=cable+organizer",
+   "total_results": 3000,
+   "total_is_floor": true,
+   "organic_listings_read": 24,
+   "median_reviews": 254.0,
+   "max_reviews": 6825,
+   "listings_over_500_reviews": 10,
+   "top_title_word": "travel",
+   "top_title_word_share": 0.08,
+   "units_month_lower_bound": 1900,
+   "sponsored_on_page": 12,
+   "fetched_at": "2026-12-02 15:44"
+  }
+ },
+ "silicone spatula": {
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=silicone+spatula",
+   "organic_listings_read": 24,
+   "listings_with_badge": 22,
+   "units_month_lower_bound": 87000,
+   "top_listing": {
+    "asin": "B0CHGFG64S",
+    "title": "5 Pieces Silicone Spatulas Set, Heat Resistant Rubber Spatula",
+    "sponsored": false,
+    "price": "$8.99",
+    "rating": 4.7,
+    "reviews": 6843,
+    "bought_badge": 20000
+   },
+   "prices": [
+    "$8.99",
+    "$9.99",
+    "$4.99",
+    "$9.99",
+    "$14.21"
+   ],
+   "fetched_at": "2026-12-02 15:44"
+  },
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=silicone+spatula",
+   "total_results": 4000,
+   "total_is_floor": true,
+   "organic_listings_read": 24,
+   "median_reviews": 73.0,
+   "max_reviews": 4843,
+   "listings_over_500_reviews": 7,
+   "top_title_word": "silicone",
+   "top_title_word_share": 0.33,
+   "units_month_lower_bound": 2300,
+   "sponsored_on_page": 12,
+   "fetched_at": "2026-12-02 15:44"
+  }
+ }
+}
