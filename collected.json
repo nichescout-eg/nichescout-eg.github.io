@@ -474,6 +474,14 @@
    "top_title_word": "ugreen",
    "top_title_word_share": 0.08,
    "fetched_at": "2026-12-02 19:02"
+  },
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=laptop+stand",
+   "organic_listings_read": 16,
+   "listings_with_badge": 16,
+   "units_month_lower_bound": 64000,
+   "fetched_at": "2026-12-02 20:21"
   }
  },
  "car vacuum cleaner": {
@@ -490,6 +498,14 @@
    "top_title_word": "black",
    "top_title_word_share": 0.21,
    "fetched_at": "2026-12-02 19:03"
+  },
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=car+vacuum+cleaner",
+   "organic_listings_read": 24,
+   "listings_with_badge": 23,
+   "units_month_lower_bound": 277400,
+   "fetched_at": "2026-12-02 20:21"
   }
  },
  "wireless earbuds": {
@@ -506,6 +522,14 @@
    "top_title_word": "soundcore",
    "top_title_word_share": 0.25,
    "fetched_at": "2026-12-02 19:03"
+  },
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=wireless+earbuds",
+   "organic_listings_read": 16,
+   "listings_with_badge": 12,
+   "units_month_lower_bound": 102000,
+   "fetched_at": "2026-12-02 20:21"
   }
  },
  "pet hair remover": {
@@ -522,6 +546,14 @@
    "top_title_word": "pet",
    "top_title_word_share": 0.25,
    "fetched_at": "2026-12-02 19:04"
+  },
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=pet+hair+remover",
+   "organic_listings_read": 24,
+   "listings_with_badge": 22,
+   "units_month_lower_bound": 228850,
+   "fetched_at": "2026-12-02 20:21"
   }
  },
  "massage gun": {
@@ -538,6 +570,14 @@
    "top_title_word": "massage",
    "top_title_word_share": 0.12,
    "fetched_at": "2026-12-02 19:04"
+  },
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=massage+gun",
+   "organic_listings_read": 24,
+   "listings_with_badge": 22,
+   "units_month_lower_bound": 181300,
+   "fetched_at": "2026-12-02 20:21"
   }
  },
  "neck fan portable": {
@@ -554,6 +594,14 @@
    "top_title_word": "portable",
    "top_title_word_share": 0.42,
    "fetched_at": "2026-12-02 19:04"
+  },
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=neck+fan+portable",
+   "organic_listings_read": 24,
+   "listings_with_badge": 17,
+   "units_month_lower_bound": 27200,
+   "fetched_at": "2026-12-02 20:21"
   }
  },
  "shoe rack organizer": {
@@ -570,6 +618,14 @@
    "top_title_word": "shoe",
    "top_title_word_share": 0.12,
    "fetched_at": "2026-12-02 19:04"
+  },
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=shoe+rack+organizer",
+   "organic_listings_read": 24,
+   "listings_with_badge": 23,
+   "units_month_lower_bound": 115800,
+   "fetched_at": "2026-12-02 20:22"
   }
  },
  "travel organizer bags": {
@@ -586,6 +642,14 @@
    "top_title_word": "vagreez",
    "top_title_word_share": 0.17,
    "fetched_at": "2026-12-02 19:04"
+  },
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=travel+organizer+bags",
+   "organic_listings_read": 24,
+   "listings_with_badge": 23,
+   "units_month_lower_bound": 131100,
+   "fetched_at": "2026-12-02 20:22"
   }
  },
  "baby bath toys": {
@@ -602,6 +666,14 @@
    "top_title_word": "kidszone",
    "top_title_word_share": 0.12,
    "fetched_at": "2026-12-02 19:04"
+  },
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=baby+bath+toys",
+   "organic_listings_read": 24,
+   "listings_with_badge": 22,
+   "units_month_lower_bound": 324000,
+   "fetched_at": "2026-12-02 20:22"
   }
  },
  "desk organizer": {
@@ -618,6 +690,14 @@
    "top_title_word": "3",
    "top_title_word_share": 0.21,
    "fetched_at": "2026-12-02 19:05"
+  },
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=desk+organizer",
+   "organic_listings_read": 24,
+   "listings_with_badge": 23,
+   "units_month_lower_bound": 117600,
+   "fetched_at": "2026-12-02 20:22"
   }
  },
  "electric milk frother": {
@@ -634,6 +714,14 @@
    "top_title_word": "nespresso",
    "top_title_word_share": 0.08,
    "fetched_at": "2026-12-02 19:05"
+  },
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=electric+milk+frother",
+   "organic_listings_read": 16,
+   "listings_with_badge": 15,
+   "units_month_lower_bound": 110800,
+   "fetched_at": "2026-12-02 20:22"
   }
  },
  "garlic press": {
@@ -650,6 +738,14 @@
    "top_title_word": "garlic",
    "top_title_word_share": 0.21,
    "fetched_at": "2026-12-02 19:05"
+  },
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=garlic+press",
+   "organic_listings_read": 24,
+   "listings_with_badge": 21,
+   "units_month_lower_bound": 50100,
+   "fetched_at": "2026-12-02 20:22"
   }
  },
  "drawer organizer": {
@@ -666,6 +762,14 @@
    "top_title_word": "puricon",
    "top_title_word_share": 0.12,
    "fetched_at": "2026-12-02 19:05"
+  },
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=drawer+organizer",
+   "organic_listings_read": 24,
+   "listings_with_badge": 24,
+   "units_month_lower_bound": 163350,
+   "fetched_at": "2026-12-02 20:22"
   }
  },
  "ring light": {
@@ -682,6 +786,14 @@
    "top_title_word": "selfie",
    "top_title_word_share": 0.21,
    "fetched_at": "2026-12-02 19:05"
+  },
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=ring+light",
+   "organic_listings_read": 16,
+   "listings_with_badge": 16,
+   "units_month_lower_bound": 51950,
+   "fetched_at": "2026-12-02 20:22"
   }
  },
  "phone holder": {
@@ -698,6 +810,14 @@
    "top_title_word": "ugreen",
    "top_title_word_share": 0.17,
    "fetched_at": "2026-12-02 19:05"
+  },
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=phone+holder",
+   "organic_listings_read": 16,
+   "listings_with_badge": 16,
+   "units_month_lower_bound": 131350,
+   "fetched_at": "2026-12-02 20:23"
   }
  },
  "bluetooth speaker": {
@@ -714,6 +834,14 @@
    "top_title_word": "jbl",
    "top_title_word_share": 0.17,
    "fetched_at": "2026-12-02 19:05"
+  },
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=bluetooth+speaker",
+   "organic_listings_read": 16,
+   "listings_with_badge": 15,
+   "units_month_lower_bound": 135400,
+   "fetched_at": "2026-12-02 20:23"
   }
  },
  "power bank": {
@@ -730,6 +858,14 @@
    "top_title_word": "joyroom",
    "top_title_word_share": 0.33,
    "fetched_at": "2026-12-02 19:05"
+  },
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=power+bank",
+   "organic_listings_read": 16,
+   "listings_with_badge": 16,
+   "units_month_lower_bound": 145000,
+   "fetched_at": "2026-12-02 20:23"
   }
  },
  "usb c cable": {
@@ -746,6 +882,14 @@
    "top_title_word": "joyroom",
    "top_title_word_share": 0.21,
    "fetched_at": "2026-12-02 19:05"
+  },
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=usb+c+cable",
+   "organic_listings_read": 16,
+   "listings_with_badge": 16,
+   "units_month_lower_bound": 159000,
+   "fetched_at": "2026-12-02 20:23"
   }
  },
  "webcam": {
@@ -762,6 +906,14 @@
    "top_title_word": "logitech",
    "top_title_word_share": 0.21,
    "fetched_at": "2026-12-02 19:05"
+  },
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=webcam",
+   "organic_listings_read": 16,
+   "listings_with_badge": 15,
+   "units_month_lower_bound": 49500,
+   "fetched_at": "2026-12-02 20:23"
   }
  },
  "gaming mouse pad": {
@@ -778,6 +930,14 @@
    "top_title_word": "rgb",
    "top_title_word_share": 0.08,
    "fetched_at": "2026-12-02 19:06"
+  },
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=gaming+mouse+pad",
+   "organic_listings_read": 24,
+   "listings_with_badge": 22,
+   "units_month_lower_bound": 61200,
+   "fetched_at": "2026-12-02 20:23"
   }
  },
  "keyboard cover": {
@@ -794,6 +954,14 @@
    "top_title_word": "laptop",
    "top_title_word_share": 0.17,
    "fetched_at": "2026-12-02 19:06"
+  },
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=keyboard+cover",
+   "organic_listings_read": 16,
+   "listings_with_badge": 13,
+   "units_month_lower_bound": 23700,
+   "fetched_at": "2026-12-02 20:23"
   }
  },
  "screen protector": {
@@ -810,6 +978,14 @@
    "top_title_word": "privacy",
    "top_title_word_share": 0.21,
    "fetched_at": "2026-12-02 19:06"
+  },
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=screen+protector",
+   "organic_listings_read": 16,
+   "listings_with_badge": 16,
+   "units_month_lower_bound": 126000,
+   "fetched_at": "2026-12-02 20:23"
   }
  },
  "air fryer liner": {
@@ -826,6 +1002,14 @@
    "top_title_word": "air",
    "top_title_word_share": 0.21,
    "fetched_at": "2026-12-02 19:06"
+  },
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=air+fryer+liner",
+   "organic_listings_read": 24,
+   "listings_with_badge": 22,
+   "units_month_lower_bound": 156200,
+   "fetched_at": "2026-12-02 20:24"
   }
  },
  "food storage containers": {
@@ -842,6 +1026,14 @@
    "top_title_word": "home",
    "top_title_word_share": 0.08,
    "fetched_at": "2026-12-02 19:06"
+  },
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=food+storage+containers",
+   "organic_listings_read": 24,
+   "listings_with_badge": 23,
+   "units_month_lower_bound": 239300,
+   "fetched_at": "2026-12-02 20:24"
   }
  },
  "ice cube tray": {
@@ -858,6 +1050,14 @@
    "top_title_word": "silicone",
    "top_title_word_share": 0.17,
    "fetched_at": "2026-12-02 19:06"
+  },
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=ice+cube+tray",
+   "organic_listings_read": 24,
+   "listings_with_badge": 22,
+   "units_month_lower_bound": 87500,
+   "fetched_at": "2026-12-02 20:24"
   }
  },
  "cutting board": {
@@ -874,6 +1074,14 @@
    "top_title_word": "stainless",
    "top_title_word_share": 0.12,
    "fetched_at": "2026-12-02 19:06"
+  },
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=cutting+board",
+   "organic_listings_read": 24,
+   "listings_with_badge": 23,
+   "units_month_lower_bound": 175900,
+   "fetched_at": "2026-12-02 20:24"
   }
  },
  "knife sharpener": {
@@ -890,6 +1098,14 @@
    "top_title_word": "knife",
    "top_title_word_share": 0.12,
    "fetched_at": "2026-12-02 19:06"
+  },
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=knife+sharpener",
+   "organic_listings_read": 24,
+   "listings_with_badge": 22,
+   "units_month_lower_bound": 118200,
+   "fetched_at": "2026-12-02 20:24"
   }
  },
  "coffee grinder": {
@@ -906,6 +1122,14 @@
    "top_title_word": "de'longhi",
    "top_title_word_share": 0.25,
    "fetched_at": "2026-12-02 19:07"
+  },
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=coffee+grinder",
+   "organic_listings_read": 24,
+   "listings_with_badge": 22,
+   "units_month_lower_bound": 118000,
+   "fetched_at": "2026-12-02 20:24"
   }
  },
  "tea infuser": {
@@ -922,6 +1146,14 @@
    "top_title_word": "tea",
    "top_title_word_share": 0.17,
    "fetched_at": "2026-12-02 19:07"
+  },
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=tea+infuser",
+   "organic_listings_read": 24,
+   "listings_with_badge": 22,
+   "units_month_lower_bound": 104900,
+   "fetched_at": "2026-12-02 20:24"
   }
  },
  "bath towel set": {
@@ -938,6 +1170,14 @@
    "top_title_word": "white",
    "top_title_word_share": 0.25,
    "fetched_at": "2026-12-02 19:07"
+  },
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=bath+towel+set",
+   "organic_listings_read": 24,
+   "listings_with_badge": 21,
+   "units_month_lower_bound": 67950,
+   "fetched_at": "2026-12-02 20:24"
   }
  },
  "shower caddy": {
@@ -954,6 +1194,14 @@
    "top_title_word": "shower",
    "top_title_word_share": 0.12,
    "fetched_at": "2026-12-02 19:07"
+  },
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=shower+caddy",
+   "organic_listings_read": 24,
+   "listings_with_badge": 24,
+   "units_month_lower_bound": 144000,
+   "fetched_at": "2026-12-02 20:25"
   }
  },
  "toilet brush": {
@@ -970,6 +1218,14 @@
    "top_title_word": "ikea",
    "top_title_word_share": 0.21,
    "fetched_at": "2026-12-02 19:07"
+  },
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=toilet+brush",
+   "organic_listings_read": 24,
+   "listings_with_badge": 24,
+   "units_month_lower_bound": 200000,
+   "fetched_at": "2026-12-02 20:25"
   }
  },
  "laundry basket": {
@@ -986,6 +1242,14 @@
    "top_title_word": "el",
    "top_title_word_share": 0.21,
    "fetched_at": "2026-12-02 19:07"
+  },
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=laundry+basket",
+   "organic_listings_read": 24,
+   "listings_with_badge": 24,
+   "units_month_lower_bound": 118200,
+   "fetched_at": "2026-12-02 20:25"
   }
  },
  "clothes hangers": {
@@ -1002,6 +1266,14 @@
    "top_title_word": "utopia",
    "top_title_word_share": 0.12,
    "fetched_at": "2026-12-02 19:07"
+  },
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=clothes+hangers",
+   "organic_listings_read": 24,
+   "listings_with_badge": 23,
+   "units_month_lower_bound": 278000,
+   "fetched_at": "2026-12-02 20:25"
   }
  },
  "vacuum storage bags": {
@@ -1018,6 +1290,14 @@
    "top_title_word": "vacuum",
    "top_title_word_share": 0.17,
    "fetched_at": "2026-12-02 19:07"
+  },
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=vacuum+storage+bags",
+   "organic_listings_read": 24,
+   "listings_with_badge": 24,
+   "units_month_lower_bound": 213000,
+   "fetched_at": "2026-12-02 20:25"
   }
  },
  "curtain rods": {
@@ -1034,6 +1314,14 @@
    "top_title_word": "curtain",
    "top_title_word_share": 0.25,
    "fetched_at": "2026-12-02 19:07"
+  },
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=curtain+rods",
+   "organic_listings_read": 24,
+   "listings_with_badge": 20,
+   "units_month_lower_bound": 118000,
+   "fetched_at": "2026-12-02 20:25"
   }
  },
  "wall stickers": {
@@ -1050,6 +1338,14 @@
    "top_title_word": "home",
    "top_title_word_share": 0.08,
    "fetched_at": "2026-12-02 19:08"
+  },
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=wall+stickers",
+   "organic_listings_read": 24,
+   "listings_with_badge": 24,
+   "units_month_lower_bound": 124600,
+   "fetched_at": "2026-12-02 20:25"
   }
  },
  "door mat": {
@@ -1066,6 +1362,14 @@
    "top_title_word": "rectangular",
    "top_title_word_share": 0.38,
    "fetched_at": "2026-12-02 19:08"
+  },
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=door+mat",
+   "organic_listings_read": 24,
+   "listings_with_badge": 22,
+   "units_month_lower_bound": 72900,
+   "fetched_at": "2026-12-02 20:25"
   }
  },
  "scented candles": {
@@ -1082,6 +1386,14 @@
    "top_title_word": "scented",
    "top_title_word_share": 0.25,
    "fetched_at": "2026-12-02 19:08"
+  },
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=scented+candles",
+   "organic_listings_read": 24,
+   "listings_with_badge": 22,
+   "units_month_lower_bound": 104500,
+   "fetched_at": "2026-12-02 20:25"
   }
  },
  "essential oil diffuser": {
@@ -1098,6 +1410,14 @@
    "top_title_word": "glade",
    "top_title_word_share": 0.17,
    "fetched_at": "2026-12-02 19:08"
+  },
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=essential+oil+diffuser",
+   "organic_listings_read": 24,
+   "listings_with_badge": 21,
+   "units_month_lower_bound": 108800,
+   "fetched_at": "2026-12-02 20:26"
   }
  },
  "sunglasses": {
@@ -1114,6 +1434,14 @@
    "top_title_word": "sunglasses",
    "top_title_word_share": 0.17,
    "fetched_at": "2026-12-02 19:08"
+  },
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=sunglasses",
+   "organic_listings_read": 24,
+   "listings_with_badge": 23,
+   "units_month_lower_bound": 107000,
+   "fetched_at": "2026-12-02 20:26"
   }
  },
  "backpack": {
@@ -1130,6 +1458,14 @@
    "top_title_word": "adidas",
    "top_title_word_share": 0.21,
    "fetched_at": "2026-12-02 19:08"
+  },
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=backpack",
+   "organic_listings_read": 16,
+   "listings_with_badge": 16,
+   "units_month_lower_bound": 66300,
+   "fetched_at": "2026-12-02 20:26"
   }
  },
  "wallet men": {
@@ -1146,6 +1482,14 @@
    "top_title_word": "timberland",
    "top_title_word_share": 0.12,
    "fetched_at": "2026-12-02 19:08"
+  },
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=wallet+men",
+   "organic_listings_read": 24,
+   "listings_with_badge": 23,
+   "units_month_lower_bound": 114400,
+   "fetched_at": "2026-12-02 20:26"
   }
  },
  "belt men": {
@@ -1162,6 +1506,14 @@
    "top_title_word": "motevia",
    "top_title_word_share": 0.21,
    "fetched_at": "2026-12-02 19:08"
+  },
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=belt+men",
+   "organic_listings_read": 24,
+   "listings_with_badge": 23,
+   "units_month_lower_bound": 81200,
+   "fetched_at": "2026-12-02 20:26"
   }
  },
  "makeup brush set": {
@@ -1178,6 +1530,14 @@
    "top_title_word": "makeup",
    "top_title_word_share": 0.17,
    "fetched_at": "2026-12-02 19:08"
+  },
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=makeup+brush+set",
+   "organic_listings_read": 24,
+   "listings_with_badge": 24,
+   "units_month_lower_bound": 188150,
+   "fetched_at": "2026-12-02 20:26"
   }
  },
  "hair straightener brush": {
@@ -1194,6 +1554,14 @@
    "top_title_word": "sokany",
    "top_title_word_share": 0.25,
    "fetched_at": "2026-12-02 19:09"
+  },
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=hair+straightener+brush",
+   "organic_listings_read": 24,
+   "listings_with_badge": 22,
+   "units_month_lower_bound": 146450,
+   "fetched_at": "2026-12-02 20:26"
   }
  },
  "nail art kit": {
@@ -1210,6 +1578,158 @@
    "top_title_word": "nail",
    "top_title_word_share": 0.17,
    "fetched_at": "2026-12-02 19:09"
+  },
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=nail+art+kit",
+   "organic_listings_read": 24,
+   "listings_with_badge": 23,
+   "units_month_lower_bound": 167300,
+   "fetched_at": "2026-12-02 20:26"
+  }
+ },
+ "facial roller": {
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=facial+roller",
+   "organic_listings_read": 24,
+   "listings_with_badge": 23,
+   "units_month_lower_bound": 82650,
+   "fetched_at": "2026-12-02 20:26"
+  },
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=facial+roller",
+   "total_results": 1000,
+   "total_is_floor": true,
+   "organic_listings_read": 24,
+   "median_reviews": 90.0,
+   "max_reviews": 21624,
+   "listings_over_500_reviews": 8,
+   "units_month_lower_bound": 1250,
+   "top_title_word": "ice",
+   "top_title_word_share": 0.21,
+   "fetched_at": "2026-12-02 20:27"
+  }
+ },
+ "toothbrush holder": {
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=toothbrush+holder",
+   "organic_listings_read": 24,
+   "listings_with_badge": 21,
+   "units_month_lower_bound": 59000,
+   "fetched_at": "2026-12-02 20:27"
+  },
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=toothbrush+holder",
+   "total_results": 869,
+   "total_is_floor": false,
+   "organic_listings_read": 24,
+   "median_reviews": 13.0,
+   "max_reviews": 13390,
+   "listings_over_500_reviews": 5,
+   "units_month_lower_bound": 1400,
+   "top_title_word": "el",
+   "top_title_word_share": 0.12,
+   "fetched_at": "2026-12-02 20:27"
+  }
+ },
+ "electric toothbrush": {
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=electric+toothbrush",
+   "organic_listings_read": 24,
+   "listings_with_badge": 22,
+   "units_month_lower_bound": 364000,
+   "fetched_at": "2026-12-02 20:27"
+  },
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=electric+toothbrush",
+   "total_results": 457,
+   "total_is_floor": false,
+   "organic_listings_read": 24,
+   "median_reviews": 95.5,
+   "max_reviews": 133005,
+   "listings_over_500_reviews": 8,
+   "units_month_lower_bound": 2300,
+   "top_title_word": "oral-b",
+   "top_title_word_share": 0.21,
+   "fetched_at": "2026-12-02 20:27"
+  }
+ },
+ "beard trimmer": {
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=beard+trimmer",
+   "organic_listings_read": 24,
+   "listings_with_badge": 24,
+   "units_month_lower_bound": 219800,
+   "fetched_at": "2026-12-02 20:27"
+  },
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=beard+trimmer",
+   "total_results": 1000,
+   "total_is_floor": true,
+   "organic_listings_read": 24,
+   "median_reviews": 402.5,
+   "max_reviews": 21205,
+   "listings_over_500_reviews": 11,
+   "units_month_lower_bound": 12400,
+   "top_title_word": "vgr",
+   "top_title_word_share": 0.46,
+   "fetched_at": "2026-12-02 20:27"
+  }
+ },
+ "hair clipper": {
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=hair+clipper",
+   "organic_listings_read": 24,
+   "listings_with_badge": 22,
+   "units_month_lower_bound": 136800,
+   "fetched_at": "2026-12-02 20:27"
+  },
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=hair+clipper",
+   "total_results": 382,
+   "total_is_floor": false,
+   "organic_listings_read": 24,
+   "median_reviews": 363.5,
+   "max_reviews": 21205,
+   "listings_over_500_reviews": 10,
+   "units_month_lower_bound": 12200,
+   "top_title_word": "vgr",
+   "top_title_word_share": 0.67,
+   "fetched_at": "2026-12-02 20:28"
+  }
+ },
+ "dumbbell set": {
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=dumbbell+set",
+   "organic_listings_read": 24,
+   "listings_with_badge": 22,
+   "units_month_lower_bound": 61050,
+   "fetched_at": "2026-12-02 20:28"
+  },
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=dumbbell+set",
+   "total_results": 1000,
+   "total_is_floor": true,
+   "organic_listings_read": 24,
+   "median_reviews": 19.5,
+   "max_reviews": 322,
+   "listings_over_500_reviews": 0,
+   "units_month_lower_bound": 250,
+   "top_title_word": "sportq",
+   "top_title_word_share": 0.25,
+   "fetched_at": "2026-12-02 20:28"
   }
  }
 }
