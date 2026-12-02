@@ -94,25 +94,31 @@ def load_terms():
     return out
 
 def build(st, terms):
-    cat = dict(terms); rows = []; latest = ""
+    cat = dict(terms); rows = []; latest = ""; complete = 0
     for t, e in st.items():
-        if e.get("us", {}).get("status") != "OK" or e.get("eg", {}).get("status") != "OK": continue
-        u, g = e["us"], e["eg"]; q = urllib.parse.quote_plus(t)
-        latest = max(latest, u["fetched_at"], g["fetched_at"])
+        u = e.get("us", {})
+        if u.get("status") != "OK": continue
+        g = e.get("eg", {}); have_eg = g.get("status") == "OK"; q = urllib.parse.quote_plus(t)
+        for f in (u.get("fetched_at", ""), g.get("fetched_at", "") if have_eg else ""):
+            if f: latest = max(latest, f)
         rows.append(dict(term=t, cat=cat.get(t, "أخرى"),
             us=dict(units=u["units_month_lower_bound"], badge_listings=u["listings_with_badge"], read=u["organic_listings_read"]),
-            eg=dict(results=g["total_results"], floor=g["total_is_floor"], median_reviews=g["median_reviews"], max_reviews=g["max_reviews"],
+            eg=(dict(results=g["total_results"], floor=g["total_is_floor"], median_reviews=g["median_reviews"], max_reviews=g["max_reviews"],
                     over500=g["listings_over_500_reviews"], read=g["organic_listings_read"], units=g["units_month_lower_bound"],
-                    title_word=g["top_title_word"], title_word_share=g["top_title_word_share"]),
-            meta=None, ali=None, links=dict(us=u["url"], eg=g["url"],
+                    title_word=g["top_title_word"], title_word_share=g["top_title_word_share"]) if have_eg else None),
+            partial=(not have_eg), meta=None, ali=None,
+            links=dict(us=u["url"],
+                eg=(g["url"] if have_eg else "https://www.amazon.eg/s?language=en_AE&k=" + q),
                 meta="https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=EG&media_type=all&q=" + q,
                 ali="https://www.alibaba.com/trade/search?SearchText=" + q)))
+        if have_eg: complete += 1
+    rows.sort(key=lambda r: (0 if r["eg"] else 1, r["term"]))
     day, _, hm = (latest or "unknown").partition(" ")
     d = dict(snapshot_date=day, snapshot_time=(hm + " بتوقيت القاهرة") if hm else "", source="amazon.com و amazon.eg (صفحات البحث العامة)", rows=rows)
     json.dump(d, open("data.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     html = open("template.html", encoding="utf-8").read().replace("/*DATA*/", "window.NICHE_DATA=" + json.dumps(d, ensure_ascii=False) + ";")
     open("index.html", "w", encoding="utf-8").write(html)
-    return len(rows)
+    return len(rows), complete
 
 def main():
     terms = load_terms()
@@ -131,8 +137,8 @@ def main():
                 else: blocked[k] += 1; log("BLOCK", k, t, err)
         st = {t: v for t, v in st.items() if v}
         json.dump(st, open("collected.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    n = build(st, terms)
-    log(f"new fetches {got} | blocks {blocked} | complete products {n} of {len(terms)} terms")
+    n, complete = build(st, terms)
+    log(f"new fetches {got} | blocks {blocked} | products {n} ({complete} complete, {n-complete} US-only) of {len(terms)} terms")
 
 if __name__ == "__main__":
     main()
