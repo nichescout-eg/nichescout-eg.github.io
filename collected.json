@@ -203,5 +203,105 @@
    "sponsored_on_page": 12,
    "fetched_at": "2026-12-02 15:44"
   }
+ },
+ "led strip lights": {
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=led+strip+lights",
+   "organic_listings_read": 24,
+   "listings_with_badge": 23,
+   "units_month_lower_bound": 167000,
+   "fetched_at": "2026-12-02 18:52"
+  }
+ },
+ "electric lunch box": {
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=electric+lunch+box",
+   "organic_listings_read": 24,
+   "listings_with_badge": 22,
+   "units_month_lower_bound": 115100,
+   "fetched_at": "2026-12-02 18:52"
+  }
+ },
+ "hair clips": {
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=hair+clips",
+   "organic_listings_read": 24,
+   "listings_with_badge": 22,
+   "units_month_lower_bound": 160850,
+   "fetched_at": "2026-12-02 18:52"
+  }
+ },
+ "resistance bands": {
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=resistance+bands",
+   "organic_listings_read": 24,
+   "listings_with_badge": 24,
+   "units_month_lower_bound": 159600,
+   "fetched_at": "2026-12-02 18:53"
+  }
+ },
+ "yoga mat": {
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=yoga+mat",
+   "organic_listings_read": 24,
+   "listings_with_badge": 23,
+   "units_month_lower_bound": 67600,
+   "fetched_at": "2026-12-02 18:53"
+  }
+ },
+ "kitchen scale": {
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=kitchen+scale",
+   "organic_listings_read": 24,
+   "listings_with_badge": 22,
+   "units_month_lower_bound": 193150,
+   "fetched_at": "2026-12-02 18:53"
+  }
+ },
+ "vegetable chopper": {
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=vegetable+chopper",
+   "organic_listings_read": 24,
+   "listings_with_badge": 23,
+   "units_month_lower_bound": 133100,
+   "fetched_at": "2026-12-02 18:53"
+  }
+ },
+ "mini projector": {
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=mini+projector",
+   "organic_listings_read": 16,
+   "listings_with_badge": 14,
+   "units_month_lower_bound": 67300,
+   "fetched_at": "2026-12-02 18:53"
+  }
+ },
+ "smart watch band": {
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=smart+watch+band",
+   "organic_listings_read": 16,
+   "listings_with_badge": 16,
+   "units_month_lower_bound": 56950,
+   "fetched_at": "2026-12-02 18:53"
+  }
+ },
+ "jewelry organizer": {
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=jewelry+organizer",
+   "organic_listings_read": 24,
+   "listings_with_badge": 23,
+   "units_month_lower_bound": 51100,
+   "fetched_at": "2026-12-02 18:53"
+  }
  }
 }
