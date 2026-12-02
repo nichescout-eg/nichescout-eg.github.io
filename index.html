@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>صائد المنتجات الرابحة</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Cairo,system-ui,sans-serif;color:#e8ecf8;background:radial-gradient(1200px 600px at 80% -10%,#2b1f5c 0,transparent 60%),linear-gradient(160deg,#0b1020,#111a3a 55%,#0a0f1f);min-height:100vh}
+.wrap{max-width:640px;margin:auto;padding:18px 14px 60px}
+h1{font-size:26px;margin:6px 0 2px;font-weight:800;background:linear-gradient(90deg,#7ee8c7,#7aa2ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:#9aa6c8;font-size:14px;margin-bottom:12px}
+.snap{background:#2a2410;border:1px solid #6b5a1c;color:#f3d77a;border-radius:12px;padding:10px 12px;font-size:13px;line-height:1.7;margin-bottom:14px}
+input{width:100%;padding:13px 14px;border-radius:14px;border:1px solid #2c3a6b;background:#0f1730;color:#fff;font:inherit;font-size:16px;outline:none}
+input:focus{border-color:#7aa2ff}
+.card{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.09);border-radius:18px;padding:14px;margin-top:12px;backdrop-filter:blur(6px)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.name{font-weight:800;font-size:17px;display:flex;align-items:center;gap:8px}.rk{flex:none;width:26px;height:26px;border-radius:50%;background:#1b2550;color:#7ee8c7;font-size:13px;display:inline-flex;align-items:center;justify-content:center}
+.score{min-width:58px;text-align:center;border-radius:14px;padding:6px 8px;font-weight:800;font-size:20px;background:linear-gradient(135deg,#7ee8c7,#7aa2ff);color:#0b1020}
+.score small{display:block;font-size:10px;font-weight:600}
+.bar{height:7px;border-radius:6px;background:#1b2550;margin:8px 0 2px;overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,#7ee8c7,#7aa2ff)}
+.row{font-size:13.5px;color:#cfd6ee;line-height:1.8;margin-top:6px}
+.row b{color:#fff}
+.tag{display:inline-block;font-size:11px;padding:1px 8px;border-radius:20px;background:#3a1d28;color:#ff9db2;margin-inline-start:4px}
+.ok{background:#14382f;color:#7ee8c7}
+a{color:#7aa2ff}
+details{margin-top:8px}summary{cursor:pointer;color:#9aa6c8;font-size:13px}
+.why{font-size:13px;color:#cfd6ee;line-height:1.9;padding-top:6px}
+.foot{color:#7f8bb0;font-size:12px;line-height:1.8;margin-top:22px}
+.empty{text-align:center;color:#9aa6c8;margin-top:30px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>صائد المنتجات الرابحة</h1>
+<div class="sub">منتجات مرشحة للبيع على أمازون مصر، مرتبة حسب الطلب والمنافسة</div>
+<div class="snap" id="snap"></div>
+<input id="q" placeholder="ابحث في المنتجات (مثال: blender أو tripod)" autocomplete="off">
+<div id="list"></div>
+<div class="foot">
+الطلب في أمريكا = مجموع شارات "bought in past month" لأول نتائج غير ممولة على amazon.com، وهو حد أدنى وليس مبيعات حقيقية.<br>
+المنافسة في مصر = عدد النتائج ومتوسط التقييمات على amazon.eg. الاسم التجاري المعروض تخمين من عنوان المنتج فقط.<br>
+الإعلانات في مصر وسعر المورد غير متاحين تلقائياً (Meta و Alibaba يحجبان الجلب الآلي)، وبنعرض رابط للفحص اليدوي.<br>
+لا يوجد حساب لشحن أو جمارك أو هامش ربح في هذه النسخة.
+</div>
+</div>
+<script>window.NICHE_DATA={
+ "snapshot_date": "2026-12-02",
+ "snapshot_time": "15:44 بتوقيت القاهرة",
+ "source": "amazon.com و amazon.eg (صفحات البحث العامة)",
+ "rows": [
+  {
+   "term": "water bottle with time marker",
+   "us": {
+    "units": 27900,
+    "badge_listings": 23,
+    "read": 24
+   },
+   "eg": {
+    "results": 899,
+    "floor": false,
+    "median_reviews": 33.0,
+    "max_reviews": 3307,
+    "over500": 5,
+    "read": 24,
+    "units": 1200,
+    "title_word": "500ml",
+    "title_word_share": 0.12
+   },
+   "meta": null,
+   "ali": null,
+   "links": {
+    "meta": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=EG&media_type=all&q=water+bottle+with+time+marker",
+    "ali": "https://www.alibaba.com/trade/search?SearchText=water+bottle+with+time+marker",
+    "us": "https://www.amazon.com/s?k=water+bottle+with+time+marker",
+    "eg": "https://www.amazon.eg/s?language=en_AE&k=water+bottle+with+time+marker"
+   }
+  },
+  {
+   "term": "phone tripod",
+   "us": {
+    "units": 104000,
+    "badge_listings": 14,
+    "read": 16
+   },
+   "eg": {
+    "results": 1000,
+    "floor": true,
+    "median_reviews": 908.5,
+    "max_reviews": 37543,
+    "over500": 13,
+    "read": 24,
+    "units": 1900,
+    "title_word": "selfie",
+    "title_word_share": 0.08
+   },
+   "meta": null,
+   "ali": null,
+   "links": {
+    "meta": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=EG&media_type=all&q=phone+tripod",
+    "ali": "https://www.alibaba.com/trade/search?SearchText=phone+tripod",
+    "us": "https://www.amazon.com/s?k=phone+tripod",
+    "eg": "https://www.amazon.eg/s?language=en_AE&k=phone+tripod"
+   }
+  },
+  {
+   "term": "portable blender",
+   "us": {
+    "units": 56500,
+    "badge_listings": 15,
+    "read": 16
+   },
+   "eg": {
+    "results": 1000,
+    "floor": true,
+    "median_reviews": 181.5,
+    "max_reviews": 9867,
+    "over500": 8,
+    "read": 24,
+    "units": 1050,
+    "title_word": "portable",
+    "title_word_share": 0.25
+   },
+   "meta": null,
+   "ali": null,
+   "links": {
+    "meta": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=EG&media_type=all&q=portable+blender",
+    "ali": "https://www.alibaba.com/trade/search?SearchText=portable+blender",
+    "us": "https://www.amazon.com/s?k=portable+blender",
+    "eg": "https://www.amazon.eg/s?language=en_AE&k=portable+blender"
+   }
+  },
+  {
+   "term": "cable organizer",
+   "us": {
+    "units": 89000,
+    "badge_listings": 16,
+    "read": 16
+   },
+   "eg": {
+    "results": 3000,
+    "floor": true,
+    "median_reviews": 254.0,
+    "max_reviews": 6825,
+    "over500": 10,
+    "read": 24,
+    "units": 1900,
+    "title_word": "travel",
+    "title_word_share": 0.08
+   },
+   "meta": null,
+   "ali": null,
+   "links": {
+    "meta": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=EG&media_type=all&q=cable+organizer",
+    "ali": "https://www.alibaba.com/trade/search?SearchText=cable+organizer",
+    "us": "https://www.amazon.com/s?k=cable+organizer",
+    "eg": "https://www.amazon.eg/s?language=en_AE&k=cable+organizer"
+   }
+  },
+  {
+   "term": "silicone spatula",
+   "us": {
+    "units": 87000,
+    "badge_listings": 22,
+    "read": 24
+   },
+   "eg": {
+    "results": 4000,
+    "floor": true,
+    "median_reviews": 73.0,
+    "max_reviews": 4843,
+    "over500": 7,
+    "read": 24,
+    "units": 2300,
+    "title_word": "silicone",
+    "title_word_share": 0.33
+   },
+   "meta": null,
+   "ali": null,
+   "links": {
+    "meta": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=EG&media_type=all&q=silicone+spatula",
+    "ali": "https://www.alibaba.com/trade/search?SearchText=silicone+spatula",
+    "us": "https://www.amazon.com/s?k=silicone+spatula",
+    "eg": "https://www.amazon.eg/s?language=en_AE&k=silicone+spatula"
+   }
+  }
+ ]
+};</script>
+<script>
+const D=window.NICHE_DATA;
+const fmt=n=>Number(n).toLocaleString("ar-EG");
+function score(r){
+  // الطلب: 0-50 بمقياس لوغاريتمي، من 1,000 إلى 100,000 وحدة/شهر
+  const u=Math.max(r.us.units,1);
+  const dem=Math.max(0,Math.min(50,50*(Math.log10(u)-3)/2));
+  // المنافسة: 0-50 (أعلى = منافسة أضعف): نصفها من متوسط التقييمات (0 تقييم=25، 1000+ = 0) ونصفها من عدد النتائج (<=500 = 25، 4000+ = 0)
+  const rv=25*(1-Math.min(1,(r.eg.median_reviews||0)/1000));
+  const res=25*(1-Math.min(1,Math.max(0,(r.eg.results-500))/3500));
+  return {dem:Math.round(dem),rv:Math.round(rv),res:Math.round(res),total:Math.round(dem+rv+res)};
+}
+const rows=D.rows.map(r=>({r,s:score(r)})).sort((a,b)=>b.s.total-a.s.total);
+document.getElementById("snap").innerHTML="⚠️ <b>نسخة ثابتة (Snapshot) وليست بيانات حية.</b> الأرقام اتجمعت يوم "+D.snapshot_date+" الساعة "+D.snapshot_time+" من "+D.source+". عدد المنتجات في النسخة دي: "+fmt(rows.length)+" فقط.";
+function card(x,i){
+  const {r,s}=x,e=r.eg;
+  return `<div class="card"><div class="top"><div><div class="name"><span class="rk">${fmt(i+1)}</span><bdi>${r.term}</bdi></div></div><div class="score">${fmt(s.total)}<small>من ١٠٠</small></div></div>
+  <div class="bar"><i style="width:${s.total}%"></i></div>
+  <div class="row">🇺🇸 الطلب في أمريكا: <b>${fmt(r.us.units)}+ وحدة/شهر</b> (حد أدنى من ${fmt(r.us.badge_listings)} منتج من ${fmt(r.us.read)})</div>
+  <div class="row">🇪🇬 المنافسة على أمازون مصر: <b>${e.floor?"أكتر من ":""}${fmt(e.results)} نتيجة</b>، متوسط التقييمات <b>${fmt(e.median_reviews)}</b>، ${fmt(e.over500)} منتج فوق ٥٠٠ تقييم من ${fmt(e.read)}</div>
+  <div class="row">📣 إعلانات في مصر: <span class="tag">غير متاح</span> <a href="${r.links.meta}" target="_blank" rel="noopener">افحص يدوياً في Meta</a></div>
+  <div class="row">🏭 سعر المورد: <span class="tag">غير متاح</span> <a href="${r.links.ali}" target="_blank" rel="noopener">افحص يدوياً في Alibaba</a></div>
+  <details><summary>ليه الدرجة دي؟</summary><div class="why">
+  الطلب: <b>${s.dem}/50</b> (مقياس لوغاريتمي: ١٬٠٠٠ وحدة = صفر، ١٠٠٬٠٠٠ = ٥٠)<br>
+  التقييمات في مصر: <b>${s.rv}/25</b> (متوسط ٠ تقييم = ٢٥، ١٬٠٠٠ أو أكتر = صفر)<br>
+  عدد النتائج في مصر: <b>${s.res}/25</b> (٥٠٠ نتيجة أو أقل = ٢٥، ٤٬٠٠٠ أو أكتر = صفر)<br>
+  الإعلانات وسعر المورد ما دخلوش في الدرجة لأنهم غير متاحين.<br>
+  أكتر كلمة في عناوين النتايج: "${e.title_word}" (${Math.round((e.title_word_share||0)*100)}٪)، دي مجرد إشارة لوجود براند، مش مؤكدة.<br>
+  <a href="${r.links.us}" target="_blank" rel="noopener">بحث أمازون أمريكا</a> · <a href="${r.links.eg}" target="_blank" rel="noopener">بحث أمازون مصر</a>
+  </div></details></div>`;
+}
+function render(){
+  const t=document.getElementById("q").value.trim().toLowerCase();
+  const f=rows.filter(x=>!t||x.r.term.toLowerCase().includes(t));
+  document.getElementById("list").innerHTML=f.length?f.map((x)=>card(x,rows.indexOf(x))).join(""):'<div class="empty">مفيش نتائج في النسخة الثابتة لكلمة البحث دي</div>';
+}
+document.getElementById("q").addEventListener("input",render);render();
+</script>
+</body></html>
