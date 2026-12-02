@@ -75,8 +75,9 @@ const MON=["يناير","فبراير","مارس","أبريل","مايو","يو�
 const dp=D.snapshot_date.split("-").map(Number);
 const dateAr=ar(dp[2])+" "+MON[dp[1]-1]+" "+ar(dp[0]);
 const timeAr=D.snapshot_time.replace(/[0-9:]+/,m=>ar(m));
-const nComplete=rows.filter(x=>!x.s.partial).length;
-document.getElementById("snap").innerHTML="⚠️ <b>نسخة ثابتة (Snapshot) وليست بيانات حية.</b> الأرقام اتجمعت يوم "+dateAr+" الساعة "+timeAr+" من "+D.source+". عدد المنتجات في النسخة دي: <b>"+ar(rows.length)+"</b>، منهم <b>"+ar(nComplete)+"</b> بدرجة كاملة و<b>"+ar(rows.length-nComplete)+"</b> بدرجة طلب فقط (أمازون مصر ما رضيتش ترد، فمعلّمين <b>طلب فقط</b>).";
+const nComplete=rows.filter(x=>!x.s.partial).length,nPart=rows.length-nComplete;
+const partNote=nPart?("، منهم <b>"+ar(nComplete)+"</b> بدرجة كاملة و<b>"+ar(nPart)+"</b> بدرجة طلب فقط (أمازون مصر ما رضيتش ترد، فمعلّمين <b>طلب فقط</b>)"):"";
+document.getElementById("snap").innerHTML="⚠️ <b>نسخة ثابتة (Snapshot) وليست بيانات حية.</b> الأرقام اتجمعت يوم "+dateAr+" الساعة "+timeAr+" من "+D.source+". عدد المنتجات في النسخة دي: <b>"+ar(rows.length)+"</b>"+partNote+".";
 function card(x,i){
   const {r,s}=x,e=r.eg,pct=Math.round(s.total/s.max*100);
   const egRow = e
