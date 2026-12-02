@@ -212,6 +212,20 @@
    "listings_with_badge": 23,
    "units_month_lower_bound": 167000,
    "fetched_at": "2026-12-02 18:52"
+  },
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=led+strip+lights",
+   "total_results": 3000,
+   "total_is_floor": true,
+   "organic_listings_read": 24,
+   "median_reviews": 130.0,
+   "max_reviews": 18287,
+   "listings_over_500_reviews": 3,
+   "units_month_lower_bound": 3750,
+   "top_title_word": "led",
+   "top_title_word_share": 0.38,
+   "fetched_at": "2026-12-02 19:02"
   }
  },
  "electric lunch box": {
@@ -222,6 +236,20 @@
    "listings_with_badge": 22,
    "units_month_lower_bound": 115100,
    "fetched_at": "2026-12-02 18:52"
+  },
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=electric+lunch+box",
+   "total_results": 160,
+   "total_is_floor": false,
+   "organic_listings_read": 24,
+   "median_reviews": 3.5,
+   "max_reviews": 11842,
+   "listings_over_500_reviews": 2,
+   "units_month_lower_bound": 50,
+   "top_title_word": "electric",
+   "top_title_word_share": 0.5,
+   "fetched_at": "2026-12-02 19:02"
   }
  },
  "hair clips": {
@@ -232,6 +260,20 @@
    "listings_with_badge": 22,
    "units_month_lower_bound": 160850,
    "fetched_at": "2026-12-02 18:52"
+  },
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=hair+clips",
+   "total_results": 8000,
+   "total_is_floor": true,
+   "organic_listings_read": 24,
+   "median_reviews": 104.5,
+   "max_reviews": 8008,
+   "listings_over_500_reviews": 7,
+   "units_month_lower_bound": 5450,
+   "top_title_word": "zozy",
+   "top_title_word_share": 0.17,
+   "fetched_at": "2026-12-02 19:03"
   }
  },
  "resistance bands": {
@@ -242,6 +284,20 @@
    "listings_with_badge": 24,
    "units_month_lower_bound": 159600,
    "fetched_at": "2026-12-02 18:53"
+  },
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=resistance+bands",
+   "total_results": 3000,
+   "total_is_floor": true,
+   "organic_listings_read": 24,
+   "median_reviews": 1694.0,
+   "max_reviews": 33217,
+   "listings_over_500_reviews": 14,
+   "units_month_lower_bound": 3100,
+   "top_title_word": "sportq",
+   "top_title_word_share": 0.21,
+   "fetched_at": "2026-12-02 19:03"
   }
  },
  "yoga mat": {
@@ -252,6 +308,20 @@
    "listings_with_badge": 23,
    "units_month_lower_bound": 67600,
    "fetched_at": "2026-12-02 18:53"
+  },
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=yoga+mat",
+   "total_results": 890,
+   "total_is_floor": false,
+   "organic_listings_read": 24,
+   "median_reviews": 82.0,
+   "max_reviews": 30743,
+   "listings_over_500_reviews": 8,
+   "units_month_lower_bound": 750,
+   "top_title_word": "yoga",
+   "top_title_word_share": 0.21,
+   "fetched_at": "2026-12-02 19:03"
   }
  },
  "kitchen scale": {
@@ -262,6 +332,20 @@
    "listings_with_badge": 22,
    "units_month_lower_bound": 193150,
    "fetched_at": "2026-12-02 18:53"
+  },
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=kitchen+scale",
+   "total_results": 3000,
+   "total_is_floor": true,
+   "organic_listings_read": 24,
+   "median_reviews": 1605.5,
+   "max_reviews": 21624,
+   "listings_over_500_reviews": 17,
+   "units_month_lower_bound": 8550,
+   "top_title_word": "digital",
+   "top_title_word_share": 0.12,
+   "fetched_at": "2026-12-02 19:03"
   }
  },
  "vegetable chopper": {
@@ -272,6 +356,20 @@
    "listings_with_badge": 23,
    "units_month_lower_bound": 133100,
    "fetched_at": "2026-12-02 18:53"
+  },
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=vegetable+chopper",
+   "total_results": 2000,
+   "total_is_floor": true,
+   "organic_listings_read": 24,
+   "median_reviews": 364.5,
+   "max_reviews": 21937,
+   "listings_over_500_reviews": 10,
+   "units_month_lower_bound": 2100,
+   "top_title_word": "vegetable",
+   "top_title_word_share": 0.17,
+   "fetched_at": "2026-12-02 19:03"
   }
  },
  "mini projector": {
@@ -282,6 +380,20 @@
    "listings_with_badge": 14,
    "units_month_lower_bound": 67300,
    "fetched_at": "2026-12-02 18:53"
+  },
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=mini+projector",
+   "total_results": 151,
+   "total_is_floor": false,
+   "organic_listings_read": 24,
+   "median_reviews": 69.5,
+   "max_reviews": 1651,
+   "listings_over_500_reviews": 6,
+   "units_month_lower_bound": 100,
+   "top_title_word": "mini",
+   "top_title_word_share": 0.21,
+   "fetched_at": "2026-12-02 19:03"
   }
  },
  "smart watch band": {
@@ -292,6 +404,20 @@
    "listings_with_badge": 16,
    "units_month_lower_bound": 56950,
    "fetched_at": "2026-12-02 18:53"
+  },
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=smart+watch+band",
+   "total_results": 664,
+   "total_is_floor": false,
+   "organic_listings_read": 24,
+   "median_reviews": 280.0,
+   "max_reviews": 4766,
+   "listings_over_500_reviews": 11,
+   "units_month_lower_bound": 1500,
+   "top_title_word": "meliya",
+   "top_title_word_share": 0.08,
+   "fetched_at": "2026-12-02 19:03"
   }
  },
  "jewelry organizer": {
@@ -302,6 +428,788 @@
    "listings_with_badge": 23,
    "units_month_lower_bound": 51100,
    "fetched_at": "2026-12-02 18:53"
+  },
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=jewelry+organizer",
+   "total_results": 10000,
+   "total_is_floor": true,
+   "organic_listings_read": 24,
+   "median_reviews": 405.5,
+   "max_reviews": 4824,
+   "listings_over_500_reviews": 10,
+   "units_month_lower_bound": 4550,
+   "top_title_word": "yabely",
+   "top_title_word_share": 0.08,
+   "fetched_at": "2026-12-02 19:04"
+  }
+ },
+ "car phone holder": {
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=car+phone+holder",
+   "total_results": 9000,
+   "total_is_floor": true,
+   "organic_listings_read": 24,
+   "median_reviews": 149.5,
+   "max_reviews": 8023,
+   "listings_over_500_reviews": 11,
+   "units_month_lower_bound": 2200,
+   "top_title_word": "joyroom",
+   "top_title_word_share": 0.25,
+   "fetched_at": "2026-12-02 19:02"
+  }
+ },
+ "laptop stand": {
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=laptop+stand",
+   "total_results": 10000,
+   "total_is_floor": true,
+   "organic_listings_read": 24,
+   "median_reviews": 410.0,
+   "max_reviews": 48828,
+   "listings_over_500_reviews": 11,
+   "units_month_lower_bound": 7800,
+   "top_title_word": "ugreen",
+   "top_title_word_share": 0.08,
+   "fetched_at": "2026-12-02 19:02"
+  }
+ },
+ "car vacuum cleaner": {
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=car+vacuum+cleaner",
+   "total_results": 511,
+   "total_is_floor": false,
+   "organic_listings_read": 24,
+   "median_reviews": 225.0,
+   "max_reviews": 4609,
+   "listings_over_500_reviews": 6,
+   "units_month_lower_bound": 1850,
+   "top_title_word": "black",
+   "top_title_word_share": 0.21,
+   "fetched_at": "2026-12-02 19:03"
+  }
+ },
+ "wireless earbuds": {
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=wireless+earbuds",
+   "total_results": 953,
+   "total_is_floor": false,
+   "organic_listings_read": 24,
+   "median_reviews": 585.5,
+   "max_reviews": 29772,
+   "listings_over_500_reviews": 13,
+   "units_month_lower_bound": 13500,
+   "top_title_word": "soundcore",
+   "top_title_word_share": 0.25,
+   "fetched_at": "2026-12-02 19:03"
+  }
+ },
+ "pet hair remover": {
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=pet+hair+remover",
+   "total_results": 1000,
+   "total_is_floor": true,
+   "organic_listings_read": 24,
+   "median_reviews": 245.0,
+   "max_reviews": 168112,
+   "listings_over_500_reviews": 11,
+   "units_month_lower_bound": 1700,
+   "top_title_word": "pet",
+   "top_title_word_share": 0.25,
+   "fetched_at": "2026-12-02 19:04"
+  }
+ },
+ "massage gun": {
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=massage+gun",
+   "total_results": 807,
+   "total_is_floor": false,
+   "organic_listings_read": 24,
+   "median_reviews": 251.0,
+   "max_reviews": 18162,
+   "listings_over_500_reviews": 11,
+   "units_month_lower_bound": 2650,
+   "top_title_word": "massage",
+   "top_title_word_share": 0.12,
+   "fetched_at": "2026-12-02 19:04"
+  }
+ },
+ "neck fan portable": {
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=neck+fan+portable",
+   "total_results": 3000,
+   "total_is_floor": true,
+   "organic_listings_read": 24,
+   "median_reviews": 1119.0,
+   "max_reviews": 62421,
+   "listings_over_500_reviews": 17,
+   "units_month_lower_bound": 100,
+   "top_title_word": "portable",
+   "top_title_word_share": 0.42,
+   "fetched_at": "2026-12-02 19:04"
+  }
+ },
+ "shoe rack organizer": {
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=shoe+rack+organizer",
+   "total_results": 1000,
+   "total_is_floor": true,
+   "organic_listings_read": 24,
+   "median_reviews": 60.5,
+   "max_reviews": 3261,
+   "listings_over_500_reviews": 5,
+   "units_month_lower_bound": 1200,
+   "top_title_word": "shoe",
+   "top_title_word_share": 0.12,
+   "fetched_at": "2026-12-02 19:04"
+  }
+ },
+ "travel organizer bags": {
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=travel+organizer+bags",
+   "total_results": 4000,
+   "total_is_floor": true,
+   "organic_listings_read": 24,
+   "median_reviews": 807.0,
+   "max_reviews": 13067,
+   "listings_over_500_reviews": 13,
+   "units_month_lower_bound": 3550,
+   "top_title_word": "vagreez",
+   "top_title_word_share": 0.17,
+   "fetched_at": "2026-12-02 19:04"
+  }
+ },
+ "baby bath toys": {
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=baby+bath+toys",
+   "total_results": 121,
+   "total_is_floor": false,
+   "organic_listings_read": 24,
+   "median_reviews": 40.0,
+   "max_reviews": 4865,
+   "listings_over_500_reviews": 5,
+   "units_month_lower_bound": 1550,
+   "top_title_word": "kidszone",
+   "top_title_word_share": 0.12,
+   "fetched_at": "2026-12-02 19:04"
+  }
+ },
+ "desk organizer": {
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=desk+organizer",
+   "total_results": 1000,
+   "total_is_floor": true,
+   "organic_listings_read": 24,
+   "median_reviews": 240.5,
+   "max_reviews": 5288,
+   "listings_over_500_reviews": 6,
+   "units_month_lower_bound": 3300,
+   "top_title_word": "3",
+   "top_title_word_share": 0.21,
+   "fetched_at": "2026-12-02 19:05"
+  }
+ },
+ "electric milk frother": {
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=electric+milk+frother",
+   "total_results": 600,
+   "total_is_floor": false,
+   "organic_listings_read": 24,
+   "median_reviews": 498.5,
+   "max_reviews": 12048,
+   "listings_over_500_reviews": 12,
+   "units_month_lower_bound": 6450,
+   "top_title_word": "nespresso",
+   "top_title_word_share": 0.08,
+   "fetched_at": "2026-12-02 19:05"
+  }
+ },
+ "garlic press": {
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=garlic+press",
+   "total_results": 899,
+   "total_is_floor": false,
+   "organic_listings_read": 24,
+   "median_reviews": 88.5,
+   "max_reviews": 31011,
+   "listings_over_500_reviews": 6,
+   "units_month_lower_bound": 950,
+   "top_title_word": "garlic",
+   "top_title_word_share": 0.21,
+   "fetched_at": "2026-12-02 19:05"
+  }
+ },
+ "drawer organizer": {
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=drawer+organizer",
+   "total_results": 5000,
+   "total_is_floor": true,
+   "organic_listings_read": 24,
+   "median_reviews": 436.5,
+   "max_reviews": 14104,
+   "listings_over_500_reviews": 12,
+   "units_month_lower_bound": 6350,
+   "top_title_word": "puricon",
+   "top_title_word_share": 0.12,
+   "fetched_at": "2026-12-02 19:05"
+  }
+ },
+ "ring light": {
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=ring+light",
+   "total_results": 5000,
+   "total_is_floor": true,
+   "organic_listings_read": 24,
+   "median_reviews": 112.0,
+   "max_reviews": 5401,
+   "listings_over_500_reviews": 6,
+   "units_month_lower_bound": 1250,
+   "top_title_word": "selfie",
+   "top_title_word_share": 0.21,
+   "fetched_at": "2026-12-02 19:05"
+  }
+ },
+ "phone holder": {
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=phone+holder",
+   "total_results": 7000,
+   "total_is_floor": true,
+   "organic_listings_read": 24,
+   "median_reviews": 952.0,
+   "max_reviews": 23402,
+   "listings_over_500_reviews": 15,
+   "units_month_lower_bound": 7300,
+   "top_title_word": "ugreen",
+   "top_title_word_share": 0.17,
+   "fetched_at": "2026-12-02 19:05"
+  }
+ },
+ "bluetooth speaker": {
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=bluetooth+speaker",
+   "total_results": 1000,
+   "total_is_floor": true,
+   "organic_listings_read": 24,
+   "median_reviews": 71.5,
+   "max_reviews": 25845,
+   "listings_over_500_reviews": 9,
+   "units_month_lower_bound": 950,
+   "top_title_word": "jbl",
+   "top_title_word_share": 0.17,
+   "fetched_at": "2026-12-02 19:05"
+  }
+ },
+ "power bank": {
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=power+bank",
+   "total_results": 3000,
+   "total_is_floor": true,
+   "organic_listings_read": 24,
+   "median_reviews": 82.5,
+   "max_reviews": 11181,
+   "listings_over_500_reviews": 4,
+   "units_month_lower_bound": 8050,
+   "top_title_word": "joyroom",
+   "top_title_word_share": 0.33,
+   "fetched_at": "2026-12-02 19:05"
+  }
+ },
+ "usb c cable": {
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=usb+c+cable",
+   "total_results": 2000,
+   "total_is_floor": true,
+   "organic_listings_read": 24,
+   "median_reviews": 358.0,
+   "max_reviews": 47625,
+   "listings_over_500_reviews": 11,
+   "units_month_lower_bound": 11350,
+   "top_title_word": "joyroom",
+   "top_title_word_share": 0.21,
+   "fetched_at": "2026-12-02 19:05"
+  }
+ },
+ "webcam": {
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=webcam",
+   "total_results": 181,
+   "total_is_floor": false,
+   "organic_listings_read": 24,
+   "median_reviews": 280.5,
+   "max_reviews": 150843,
+   "listings_over_500_reviews": 10,
+   "units_month_lower_bound": 1350,
+   "top_title_word": "logitech",
+   "top_title_word_share": 0.21,
+   "fetched_at": "2026-12-02 19:05"
+  }
+ },
+ "gaming mouse pad": {
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=gaming+mouse+pad",
+   "total_results": 1000,
+   "total_is_floor": true,
+   "organic_listings_read": 24,
+   "median_reviews": 558.5,
+   "max_reviews": 29173,
+   "listings_over_500_reviews": 12,
+   "units_month_lower_bound": 5200,
+   "top_title_word": "rgb",
+   "top_title_word_share": 0.08,
+   "fetched_at": "2026-12-02 19:06"
+  }
+ },
+ "keyboard cover": {
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=keyboard+cover",
+   "total_results": 643,
+   "total_is_floor": false,
+   "organic_listings_read": 24,
+   "median_reviews": 28.5,
+   "max_reviews": 3599,
+   "listings_over_500_reviews": 5,
+   "units_month_lower_bound": 200,
+   "top_title_word": "laptop",
+   "top_title_word_share": 0.17,
+   "fetched_at": "2026-12-02 19:06"
+  }
+ },
+ "screen protector": {
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=screen+protector",
+   "total_results": 356,
+   "total_is_floor": false,
+   "organic_listings_read": 24,
+   "median_reviews": 124.0,
+   "max_reviews": 46927,
+   "listings_over_500_reviews": 9,
+   "units_month_lower_bound": 2100,
+   "top_title_word": "privacy",
+   "top_title_word_share": 0.21,
+   "fetched_at": "2026-12-02 19:06"
+  }
+ },
+ "air fryer liner": {
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=air+fryer+liner",
+   "total_results": 1000,
+   "total_is_floor": true,
+   "organic_listings_read": 24,
+   "median_reviews": 1011.5,
+   "max_reviews": 18583,
+   "listings_over_500_reviews": 14,
+   "units_month_lower_bound": 9700,
+   "top_title_word": "air",
+   "top_title_word_share": 0.21,
+   "fetched_at": "2026-12-02 19:06"
+  }
+ },
+ "food storage containers": {
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=food+storage+containers",
+   "total_results": 10000,
+   "total_is_floor": true,
+   "organic_listings_read": 24,
+   "median_reviews": 193.5,
+   "max_reviews": 32224,
+   "listings_over_500_reviews": 6,
+   "units_month_lower_bound": 2950,
+   "top_title_word": "home",
+   "top_title_word_share": 0.08,
+   "fetched_at": "2026-12-02 19:06"
+  }
+ },
+ "ice cube tray": {
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=ice+cube+tray",
+   "total_results": 2000,
+   "total_is_floor": true,
+   "organic_listings_read": 24,
+   "median_reviews": 345.5,
+   "max_reviews": 13225,
+   "listings_over_500_reviews": 11,
+   "units_month_lower_bound": 1200,
+   "top_title_word": "silicone",
+   "top_title_word_share": 0.17,
+   "fetched_at": "2026-12-02 19:06"
+  }
+ },
+ "cutting board": {
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=cutting+board",
+   "total_results": 6000,
+   "total_is_floor": true,
+   "organic_listings_read": 24,
+   "median_reviews": 267.0,
+   "max_reviews": 7299,
+   "listings_over_500_reviews": 8,
+   "units_month_lower_bound": 2850,
+   "top_title_word": "stainless",
+   "top_title_word_share": 0.12,
+   "fetched_at": "2026-12-02 19:06"
+  }
+ },
+ "knife sharpener": {
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=knife+sharpener",
+   "total_results": 372,
+   "total_is_floor": false,
+   "organic_listings_read": 24,
+   "median_reviews": 23.5,
+   "max_reviews": 42948,
+   "listings_over_500_reviews": 4,
+   "units_month_lower_bound": 1550,
+   "top_title_word": "knife",
+   "top_title_word_share": 0.12,
+   "fetched_at": "2026-12-02 19:06"
+  }
+ },
+ "coffee grinder": {
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=coffee+grinder",
+   "total_results": 792,
+   "total_is_floor": false,
+   "organic_listings_read": 24,
+   "median_reviews": 67.5,
+   "max_reviews": 8780,
+   "listings_over_500_reviews": 8,
+   "units_month_lower_bound": 1050,
+   "top_title_word": "de'longhi",
+   "top_title_word_share": 0.25,
+   "fetched_at": "2026-12-02 19:07"
+  }
+ },
+ "tea infuser": {
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=tea+infuser",
+   "total_results": 807,
+   "total_is_floor": false,
+   "organic_listings_read": 24,
+   "median_reviews": 32.0,
+   "max_reviews": 2615,
+   "listings_over_500_reviews": 3,
+   "units_month_lower_bound": 750,
+   "top_title_word": "tea",
+   "top_title_word_share": 0.17,
+   "fetched_at": "2026-12-02 19:07"
+  }
+ },
+ "bath towel set": {
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=bath+towel+set",
+   "total_results": 168,
+   "total_is_floor": false,
+   "organic_listings_read": 24,
+   "median_reviews": 119.0,
+   "max_reviews": 12029,
+   "listings_over_500_reviews": 8,
+   "units_month_lower_bound": 200,
+   "top_title_word": "white",
+   "top_title_word_share": 0.25,
+   "fetched_at": "2026-12-02 19:07"
+  }
+ },
+ "shower caddy": {
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=shower+caddy",
+   "total_results": 420,
+   "total_is_floor": false,
+   "organic_listings_read": 24,
+   "median_reviews": 643.0,
+   "max_reviews": 43517,
+   "listings_over_500_reviews": 12,
+   "units_month_lower_bound": 2250,
+   "top_title_word": "shower",
+   "top_title_word_share": 0.12,
+   "fetched_at": "2026-12-02 19:07"
+  }
+ },
+ "toilet brush": {
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=toilet+brush",
+   "total_results": 492,
+   "total_is_floor": false,
+   "organic_listings_read": 24,
+   "median_reviews": 27.0,
+   "max_reviews": 6614,
+   "listings_over_500_reviews": 6,
+   "units_month_lower_bound": 1650,
+   "top_title_word": "ikea",
+   "top_title_word_share": 0.21,
+   "fetched_at": "2026-12-02 19:07"
+  }
+ },
+ "laundry basket": {
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=laundry+basket",
+   "total_results": 3000,
+   "total_is_floor": true,
+   "organic_listings_read": 24,
+   "median_reviews": 197.5,
+   "max_reviews": 1848,
+   "listings_over_500_reviews": 6,
+   "units_month_lower_bound": 1650,
+   "top_title_word": "el",
+   "top_title_word_share": 0.21,
+   "fetched_at": "2026-12-02 19:07"
+  }
+ },
+ "clothes hangers": {
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=clothes+hangers",
+   "total_results": 4000,
+   "total_is_floor": true,
+   "organic_listings_read": 24,
+   "median_reviews": 922.5,
+   "max_reviews": 82545,
+   "listings_over_500_reviews": 15,
+   "units_month_lower_bound": 12200,
+   "top_title_word": "utopia",
+   "top_title_word_share": 0.12,
+   "fetched_at": "2026-12-02 19:07"
+  }
+ },
+ "vacuum storage bags": {
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=vacuum+storage+bags",
+   "total_results": 434,
+   "total_is_floor": false,
+   "organic_listings_read": 24,
+   "median_reviews": 123.5,
+   "max_reviews": 97717,
+   "listings_over_500_reviews": 10,
+   "units_month_lower_bound": 2200,
+   "top_title_word": "vacuum",
+   "top_title_word_share": 0.17,
+   "fetched_at": "2026-12-02 19:07"
+  }
+ },
+ "curtain rods": {
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=curtain+rods",
+   "total_results": 186,
+   "total_is_floor": false,
+   "organic_listings_read": 24,
+   "median_reviews": 26.0,
+   "max_reviews": 203,
+   "listings_over_500_reviews": 0,
+   "units_month_lower_bound": 150,
+   "top_title_word": "curtain",
+   "top_title_word_share": 0.25,
+   "fetched_at": "2026-12-02 19:07"
+  }
+ },
+ "wall stickers": {
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=wall+stickers",
+   "total_results": 8000,
+   "total_is_floor": true,
+   "organic_listings_read": 24,
+   "median_reviews": 50.5,
+   "max_reviews": 19545,
+   "listings_over_500_reviews": 7,
+   "units_month_lower_bound": 900,
+   "top_title_word": "home",
+   "top_title_word_share": 0.08,
+   "fetched_at": "2026-12-02 19:08"
+  }
+ },
+ "door mat": {
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=door+mat",
+   "total_results": 1000,
+   "total_is_floor": true,
+   "organic_listings_read": 24,
+   "median_reviews": 22.5,
+   "max_reviews": 2216,
+   "listings_over_500_reviews": 2,
+   "units_month_lower_bound": 1500,
+   "top_title_word": "rectangular",
+   "top_title_word_share": 0.38,
+   "fetched_at": "2026-12-02 19:08"
+  }
+ },
+ "scented candles": {
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=scented+candles",
+   "total_results": 848,
+   "total_is_floor": false,
+   "organic_listings_read": 24,
+   "median_reviews": 18.0,
+   "max_reviews": 4041,
+   "listings_over_500_reviews": 4,
+   "units_month_lower_bound": 500,
+   "top_title_word": "scented",
+   "top_title_word_share": 0.25,
+   "fetched_at": "2026-12-02 19:08"
+  }
+ },
+ "essential oil diffuser": {
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=essential+oil+diffuser",
+   "total_results": 508,
+   "total_is_floor": false,
+   "organic_listings_read": 24,
+   "median_reviews": 129.0,
+   "max_reviews": 5888,
+   "listings_over_500_reviews": 6,
+   "units_month_lower_bound": 4150,
+   "top_title_word": "glade",
+   "top_title_word_share": 0.17,
+   "fetched_at": "2026-12-02 19:08"
+  }
+ },
+ "sunglasses": {
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=sunglasses",
+   "total_results": 7000,
+   "total_is_floor": true,
+   "organic_listings_read": 24,
+   "median_reviews": 34.5,
+   "max_reviews": 2247,
+   "listings_over_500_reviews": 3,
+   "units_month_lower_bound": 400,
+   "top_title_word": "sunglasses",
+   "top_title_word_share": 0.17,
+   "fetched_at": "2026-12-02 19:08"
+  }
+ },
+ "backpack": {
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=backpack",
+   "total_results": 30000,
+   "total_is_floor": true,
+   "organic_listings_read": 24,
+   "median_reviews": 214.0,
+   "max_reviews": 4207,
+   "listings_over_500_reviews": 8,
+   "units_month_lower_bound": 3950,
+   "top_title_word": "adidas",
+   "top_title_word_share": 0.21,
+   "fetched_at": "2026-12-02 19:08"
+  }
+ },
+ "wallet men": {
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=wallet+men",
+   "total_results": 2000,
+   "total_is_floor": true,
+   "organic_listings_read": 24,
+   "median_reviews": 101.5,
+   "max_reviews": 45019,
+   "listings_over_500_reviews": 7,
+   "units_month_lower_bound": 1000,
+   "top_title_word": "timberland",
+   "top_title_word_share": 0.12,
+   "fetched_at": "2026-12-02 19:08"
+  }
+ },
+ "belt men": {
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=belt+men",
+   "total_results": 185,
+   "total_is_floor": false,
+   "organic_listings_read": 24,
+   "median_reviews": 32.5,
+   "max_reviews": 288,
+   "listings_over_500_reviews": 0,
+   "units_month_lower_bound": 750,
+   "top_title_word": "motevia",
+   "top_title_word_share": 0.21,
+   "fetched_at": "2026-12-02 19:08"
+  }
+ },
+ "makeup brush set": {
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=makeup+brush+set",
+   "total_results": 1000,
+   "total_is_floor": true,
+   "organic_listings_read": 24,
+   "median_reviews": 43.5,
+   "max_reviews": 55675,
+   "listings_over_500_reviews": 3,
+   "units_month_lower_bound": 1500,
+   "top_title_word": "makeup",
+   "top_title_word_share": 0.17,
+   "fetched_at": "2026-12-02 19:08"
+  }
+ },
+ "hair straightener brush": {
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=hair+straightener+brush",
+   "total_results": 408,
+   "total_is_floor": false,
+   "organic_listings_read": 24,
+   "median_reviews": 99.5,
+   "max_reviews": 70162,
+   "listings_over_500_reviews": 5,
+   "units_month_lower_bound": 2700,
+   "top_title_word": "sokany",
+   "top_title_word_share": 0.25,
+   "fetched_at": "2026-12-02 19:09"
+  }
+ },
+ "nail art kit": {
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=nail+art+kit",
+   "total_results": 1000,
+   "total_is_floor": false,
+   "organic_listings_read": 24,
+   "median_reviews": 5.0,
+   "max_reviews": 905,
+   "listings_over_500_reviews": 2,
+   "units_month_lower_bound": 750,
+   "top_title_word": "nail",
+   "top_title_word_share": 0.17,
+   "fetched_at": "2026-12-02 19:09"
   }
  }
 }
