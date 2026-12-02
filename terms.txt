@@ -1,0 +1,94 @@
+# term | category (Arabic label). Edit this file to change what the collector searches.
+silicone spatula | المطبخ
+portable blender | المطبخ
+phone tripod | موبايل وإلكترونيات
+water bottle with time marker | المطبخ
+cable organizer | موبايل وإلكترونيات
+led strip lights | المنزل
+car phone holder | السيارة
+electric lunch box | المطبخ
+laptop stand | موبايل وإلكترونيات
+hair clips | عناية وجمال
+resistance bands | رياضة
+yoga mat | رياضة
+kitchen scale | المطبخ
+vegetable chopper | المطبخ
+car vacuum cleaner | السيارة
+mini projector | موبايل وإلكترونيات
+wireless earbuds | موبايل وإلكترونيات
+smart watch band | موبايل وإلكترونيات
+jewelry organizer | المنزل
+pet hair remover | حيوانات أليفة
+massage gun | رياضة
+neck fan portable | موبايل وإلكترونيات
+shoe rack organizer | المنزل
+travel organizer bags | المنزل
+baby bath toys | أطفال
+desk organizer | المنزل
+electric milk frother | المطبخ
+garlic press | المطبخ
+drawer organizer | المنزل
+ring light | موبايل وإلكترونيات
+phone holder | موبايل وإلكترونيات
+bluetooth speaker | موبايل وإلكترونيات
+power bank | موبايل وإلكترونيات
+usb c cable | موبايل وإلكترونيات
+webcam | موبايل وإلكترونيات
+gaming mouse pad | موبايل وإلكترونيات
+keyboard cover | موبايل وإلكترونيات
+screen protector | موبايل وإلكترونيات
+air fryer liner | المطبخ
+food storage containers | المطبخ
+ice cube tray | المطبخ
+cutting board | المطبخ
+knife sharpener | المطبخ
+coffee grinder | المطبخ
+tea infuser | المطبخ
+bath towel set | المنزل
+shower caddy | المنزل
+toilet brush | المنزل
+laundry basket | المنزل
+clothes hangers | المنزل
+vacuum storage bags | المنزل
+curtain rods | المنزل
+wall stickers | المنزل
+door mat | المنزل
+scented candles | المنزل
+essential oil diffuser | المنزل
+sunglasses | موضة
+backpack | موضة
+wallet men | موضة
+belt men | موضة
+makeup brush set | عناية وجمال
+hair straightener brush | عناية وجمال
+nail art kit | عناية وجمال
+facial roller | عناية وجمال
+toothbrush holder | المنزل
+electric toothbrush | عناية وجمال
+beard trimmer | عناية وجمال
+hair clipper | عناية وجمال
+dumbbell set | رياضة
+jump rope | رياضة
+foam roller | رياضة
+yoga block | رياضة
+sports water bottle | رياضة
+bike phone mount | السيارة
+camping lantern | رحلات
+car seat cover | السيارة
+steering wheel cover | السيارة
+car air freshener | السيارة
+dash cam | السيارة
+tire inflator | السيارة
+baby monitor | أطفال
+baby feeding bottle | أطفال
+kids backpack | أطفال
+puzzle for kids | أطفال
+educational toys | أطفال
+pet water fountain | حيوانات أليفة
+cat scratching post | حيوانات أليفة
+dog leash | حيوانات أليفة
+pet grooming glove | حيوانات أليفة
+desk lamp | المنزل
+office chair cushion | المنزل
+notebook planner | مكتب
+pen set | مكتب
