@@ -1,6 +1,6 @@
 {
  "snapshot_date": "2026-12-02",
- "snapshot_time": "20:28 بتوقيت القاهرة",
+ "snapshot_time": "23:01 بتوقيت القاهرة",
  "source": "amazon.com و amazon.eg (صفحات البحث العامة)",
  "rows": [
   {
@@ -233,6 +233,35 @@
     "eg": "https://www.amazon.eg/s?language=en_AE&k=cable+organizer",
     "meta": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=EG&media_type=all&q=cable+organizer",
     "ali": "https://www.alibaba.com/trade/search?SearchText=cable+organizer"
+   }
+  },
+  {
+   "term": "car phone holder",
+   "cat": "السيارة",
+   "us": {
+    "units": 123100,
+    "badge_listings": 16,
+    "read": 16
+   },
+   "eg": {
+    "results": 9000,
+    "floor": true,
+    "median_reviews": 149.5,
+    "max_reviews": 8023,
+    "over500": 11,
+    "read": 24,
+    "units": 2200,
+    "title_word": "joyroom",
+    "title_word_share": 0.25
+   },
+   "partial": false,
+   "meta": null,
+   "ali": null,
+   "links": {
+    "us": "https://www.amazon.com/s?k=car+phone+holder",
+    "eg": "https://www.amazon.eg/s?language=en_AE&k=car+phone+holder",
+    "meta": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=EG&media_type=all&q=car+phone+holder",
+    "ali": "https://www.alibaba.com/trade/search?SearchText=car+phone+holder"
    }
   },
   {
@@ -1973,6 +2002,63 @@
     "eg": "https://www.amazon.eg/s?language=en_AE&k=yoga+mat",
     "meta": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=EG&media_type=all&q=yoga+mat",
     "ali": "https://www.alibaba.com/trade/search?SearchText=yoga+mat"
+   }
+  },
+  {
+   "term": "foam roller",
+   "cat": "رياضة",
+   "us": {
+    "units": 72550,
+    "badge_listings": 22,
+    "read": 24
+   },
+   "eg": null,
+   "partial": true,
+   "meta": null,
+   "ali": null,
+   "links": {
+    "us": "https://www.amazon.com/s?k=foam+roller",
+    "eg": "https://www.amazon.eg/s?language=en_AE&k=foam+roller",
+    "meta": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=EG&media_type=all&q=foam+roller",
+    "ali": "https://www.alibaba.com/trade/search?SearchText=foam+roller"
+   }
+  },
+  {
+   "term": "sports water bottle",
+   "cat": "رياضة",
+   "us": {
+    "units": 133000,
+    "badge_listings": 23,
+    "read": 24
+   },
+   "eg": null,
+   "partial": true,
+   "meta": null,
+   "ali": null,
+   "links": {
+    "us": "https://www.amazon.com/s?k=sports+water+bottle",
+    "eg": "https://www.amazon.eg/s?language=en_AE&k=sports+water+bottle",
+    "meta": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=EG&media_type=all&q=sports+water+bottle",
+    "ali": "https://www.alibaba.com/trade/search?SearchText=sports+water+bottle"
+   }
+  },
+  {
+   "term": "yoga block",
+   "cat": "رياضة",
+   "us": {
+    "units": 40650,
+    "badge_listings": 23,
+    "read": 24
+   },
+   "eg": null,
+   "partial": true,
+   "meta": null,
+   "ali": null,
+   "links": {
+    "us": "https://www.amazon.com/s?k=yoga+block",
+    "eg": "https://www.amazon.eg/s?language=en_AE&k=yoga+block",
+    "meta": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=EG&media_type=all&q=yoga+block",
+    "ali": "https://www.alibaba.com/trade/search?SearchText=yoga+block"
    }
   }
  ]

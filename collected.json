@@ -458,6 +458,14 @@
    "top_title_word": "joyroom",
    "top_title_word_share": 0.25,
    "fetched_at": "2026-12-02 19:02"
+  },
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=car+phone+holder",
+   "organic_listings_read": 16,
+   "listings_with_badge": 16,
+   "units_month_lower_bound": 123100,
+   "fetched_at": "2026-12-02 23:00"
   }
  },
  "laptop stand": {
@@ -1730,6 +1738,36 @@
    "top_title_word": "sportq",
    "top_title_word_share": 0.25,
    "fetched_at": "2026-12-02 20:28"
+  }
+ },
+ "foam roller": {
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=foam+roller",
+   "organic_listings_read": 24,
+   "listings_with_badge": 22,
+   "units_month_lower_bound": 72550,
+   "fetched_at": "2026-12-02 23:01"
+  }
+ },
+ "yoga block": {
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=yoga+block",
+   "organic_listings_read": 24,
+   "listings_with_badge": 23,
+   "units_month_lower_bound": 40650,
+   "fetched_at": "2026-12-02 23:01"
+  }
+ },
+ "sports water bottle": {
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=sports+water+bottle",
+   "organic_listings_read": 24,
+   "listings_with_badge": 23,
+   "units_month_lower_bound": 133000,
+   "fetched_at": "2026-12-02 23:01"
   }
  }
 }
