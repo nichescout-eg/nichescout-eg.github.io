@@ -63,32 +63,40 @@ const num=x=>ar(String(x).replace(/\.0$/,""));
 function score(r){
   const u=Math.max(r.us.units,1);
   const dem=Math.max(0,Math.min(50,50*(Math.log10(u)-3)/2));
+  if(!r.eg) return {dem:Math.round(dem),rv:null,res:null,total:Math.round(dem),max:50,partial:true};
   const rv=25*(1-Math.min(1,(r.eg.median_reviews||0)/1000));
   const res=25*(1-Math.min(1,Math.max(0,(r.eg.results-500))/3500));
-  return {dem:Math.round(dem),rv:Math.round(rv),res:Math.round(res),total:Math.round(dem+rv+res)};
+  return {dem:Math.round(dem),rv:Math.round(rv),res:Math.round(res),total:Math.round(dem+rv+res),max:100,partial:false};
 }
-const rows=D.rows.map(r=>({r,s:score(r)})).sort((a,b)=>b.s.total-a.s.total);
+const rows=D.rows.map(r=>({r,s:score(r)})).sort((a,b)=>(b.s.total/b.s.max)-(a.s.total/a.s.max));
 const cats=[...new Set(rows.map(x=>x.r.cat||"أخرى"))];
 let activeCat="";
 const MON=["يناير","فبراير","مارس","أبريل","مايو","يونيو","يوليو","أغسطس","سبتمبر","أكتوبر","نوفمبر","ديسمبر"];
 const dp=D.snapshot_date.split("-").map(Number);
 const dateAr=ar(dp[2])+" "+MON[dp[1]-1]+" "+ar(dp[0]);
 const timeAr=D.snapshot_time.replace(/[0-9:]+/,m=>ar(m));
-document.getElementById("snap").innerHTML="⚠️ <b>نسخة ثابتة (Snapshot) وليست بيانات حية.</b> الأرقام اتجمعت يوم "+dateAr+" الساعة "+timeAr+" من "+D.source+". عدد المنتجات في النسخة دي: <b>"+ar(rows.length)+"</b> فقط.";
+const nComplete=rows.filter(x=>!x.s.partial).length;
+document.getElementById("snap").innerHTML="⚠️ <b>نسخة ثابتة (Snapshot) وليست بيانات حية.</b> الأرقام اتجمعت يوم "+dateAr+" الساعة "+timeAr+" من "+D.source+". عدد المنتجات في النسخة دي: <b>"+ar(rows.length)+"</b>، منهم <b>"+ar(nComplete)+"</b> بدرجة كاملة و<b>"+ar(rows.length-nComplete)+"</b> بدرجة طلب فقط (أمازون مصر ما رضيتش ترد، فمعلّمين <b>طلب فقط</b>).";
 function card(x,i){
-  const {r,s}=x,e=r.eg;
-  return `<div class="card"><div class="top"><div><div class="name"><span class="rk">${ar(i+1)}</span><bdi>${r.term}</bdi></div><div class="cat">${r.cat||""}</div></div><div class="score">${ar(s.total)}<small>من ١٠٠</small></div></div>
-  <div class="bar"><i style="width:${s.total}%"></i></div>
+  const {r,s}=x,e=r.eg,pct=Math.round(s.total/s.max*100);
+  const egRow = e
+    ? `<div class="row">🇪🇬 المنافسة على أمازون مصر: <b>${e.floor?"أكتر من ":""}${fmt(e.results)} نتيجة</b>، متوسط التقييمات <b>${num(e.median_reviews)}</b>، ${fmt(e.over500)} منتج فوق ٥٠٠ تقييم من ${fmt(e.read)}</div>`
+    : `<div class="row">🇪🇬 المنافسة على أمازون مصر: <span class="tag">غير متاح</span> <a href="${r.links.eg}" target="_blank" rel="noopener">افحص يدوياً على أمازون مصر</a></div>`;
+  const whyEg = e
+    ? `التقييمات في مصر: <b>${ar(s.rv)}/٢٥</b> (متوسط ٠ تقييم = ٢٥، ١٬٠٠٠ أو أكتر = صفر)<br>
+  عدد النتائج في مصر: <b>${ar(s.res)}/٢٥</b> (٥٠٠ نتيجة أو أقل = ٢٥، ٤٬٠٠٠ أو أكتر = صفر)<br>
+  أكتر كلمة في عناوين النتايج: "${e.title_word}" (${ar(Math.round((e.title_word_share||0)*100))}٪)، دي مجرد إشارة لوجود براند، مش مؤكدة.<br>`
+    : `المنافسة في مصر لسه ما اتجمعتش لأن أمازون مصر رفضت الطلب، فالدرجة دي بتقيس <b>الطلب بس من ٥٠</b> ومش مقارنة عادلة بمنتج درجته كاملة من ١٠٠. أول ما الجلب ينجح بتتحول لدرجة كاملة لوحدها.<br>`;
+  return `<div class="card"><div class="top"><div><div class="name"><span class="rk">${ar(i+1)}</span><bdi>${r.term}</bdi>${s.partial?'<span class="tag">طلب فقط</span>':''}</div><div class="cat">${r.cat||""}</div></div><div class="score">${ar(s.total)}<small>${s.partial?"من ٥٠ · طلب فقط":"من ١٠٠"}</small></div></div>
+  <div class="bar"><i style="width:${pct}%"></i></div>
   <div class="row">🇺🇸 الطلب في أمريكا: <b>${fmt(r.us.units)}+ وحدة/شهر</b> (حد أدنى من ${fmt(r.us.badge_listings)} منتج من ${fmt(r.us.read)})</div>
-  <div class="row">🇪🇬 المنافسة على أمازون مصر: <b>${e.floor?"أكتر من ":""}${fmt(e.results)} نتيجة</b>، متوسط التقييمات <b>${num(e.median_reviews)}</b>، ${fmt(e.over500)} منتج فوق ٥٠٠ تقييم من ${fmt(e.read)}</div>
+  ${egRow}
   <div class="row">📣 إعلانات في مصر: <span class="tag">غير متاح</span> <a href="${r.links.meta}" target="_blank" rel="noopener">افحص يدوياً في Meta</a></div>
   <div class="row">🏭 سعر المورد: <span class="tag">غير متاح</span> <a href="${r.links.ali}" target="_blank" rel="noopener">افحص يدوياً في Alibaba</a></div>
   <details><summary>ليه الدرجة دي؟</summary><div class="why">
   الطلب: <b>${ar(s.dem)}/٥٠</b> (مقياس لوغاريتمي: ١٬٠٠٠ وحدة = صفر، ١٠٠٬٠٠٠ = ٥٠)<br>
-  التقييمات في مصر: <b>${ar(s.rv)}/٢٥</b> (متوسط ٠ تقييم = ٢٥، ١٬٠٠٠ أو أكتر = صفر)<br>
-  عدد النتائج في مصر: <b>${ar(s.res)}/٢٥</b> (٥٠٠ نتيجة أو أقل = ٢٥، ٤٬٠٠٠ أو أكتر = صفر)<br>
+  ${whyEg}
   الإعلانات وسعر المورد ما دخلوش في الدرجة لأنهم غير متاحين.<br>
-  أكتر كلمة في عناوين النتايج: "${e.title_word}" (${ar(Math.round((e.title_word_share||0)*100))}٪)، دي مجرد إشارة لوجود براند، مش مؤكدة.<br>
   <a href="${r.links.us}" target="_blank" rel="noopener">بحث أمازون أمريكا</a> · <a href="${r.links.eg}" target="_blank" rel="noopener">بحث أمازون مصر</a>
   </div></details></div>`;
 }
