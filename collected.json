@@ -1769,5 +1769,45 @@
    "units_month_lower_bound": 133000,
    "fetched_at": "2026-12-02 23:01"
   }
+ },
+ "jump rope": {
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=jump+rope",
+   "organic_listings_read": 24,
+   "listings_with_badge": 23,
+   "units_month_lower_bound": 49000,
+   "fetched_at": "2026-12-03 01:22"
+  }
+ },
+ "camping lantern": {
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=camping+lantern",
+   "organic_listings_read": 24,
+   "listings_with_badge": 23,
+   "units_month_lower_bound": 184900,
+   "fetched_at": "2026-12-03 01:22"
+  }
+ },
+ "steering wheel cover": {
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=steering+wheel+cover",
+   "organic_listings_read": 24,
+   "listings_with_badge": 22,
+   "units_month_lower_bound": 39200,
+   "fetched_at": "2026-12-03 01:23"
+  }
+ },
+ "car air freshener": {
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=car+air+freshener",
+   "organic_listings_read": 24,
+   "listings_with_badge": 24,
+   "units_month_lower_bound": 176850,
+   "fetched_at": "2026-12-03 01:23"
+  }
  }
 }

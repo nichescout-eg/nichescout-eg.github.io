@@ -1,6 +1,6 @@
 {
- "snapshot_date": "2026-12-02",
- "snapshot_time": "23:01 بتوقيت القاهرة",
+ "snapshot_date": "2026-12-03",
+ "snapshot_time": "01:23 بتوقيت القاهرة",
  "source": "amazon.com و amazon.eg (صفحات البحث العامة)",
  "rows": [
   {
@@ -2005,6 +2005,44 @@
    }
   },
   {
+   "term": "camping lantern",
+   "cat": "رحلات",
+   "us": {
+    "units": 184900,
+    "badge_listings": 23,
+    "read": 24
+   },
+   "eg": null,
+   "partial": true,
+   "meta": null,
+   "ali": null,
+   "links": {
+    "us": "https://www.amazon.com/s?k=camping+lantern",
+    "eg": "https://www.amazon.eg/s?language=en_AE&k=camping+lantern",
+    "meta": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=EG&media_type=all&q=camping+lantern",
+    "ali": "https://www.alibaba.com/trade/search?SearchText=camping+lantern"
+   }
+  },
+  {
+   "term": "car air freshener",
+   "cat": "السيارة",
+   "us": {
+    "units": 176850,
+    "badge_listings": 24,
+    "read": 24
+   },
+   "eg": null,
+   "partial": true,
+   "meta": null,
+   "ali": null,
+   "links": {
+    "us": "https://www.amazon.com/s?k=car+air+freshener",
+    "eg": "https://www.amazon.eg/s?language=en_AE&k=car+air+freshener",
+    "meta": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=EG&media_type=all&q=car+air+freshener",
+    "ali": "https://www.alibaba.com/trade/search?SearchText=car+air+freshener"
+   }
+  },
+  {
    "term": "foam roller",
    "cat": "رياضة",
    "us": {
@@ -2024,6 +2062,25 @@
    }
   },
   {
+   "term": "jump rope",
+   "cat": "رياضة",
+   "us": {
+    "units": 49000,
+    "badge_listings": 23,
+    "read": 24
+   },
+   "eg": null,
+   "partial": true,
+   "meta": null,
+   "ali": null,
+   "links": {
+    "us": "https://www.amazon.com/s?k=jump+rope",
+    "eg": "https://www.amazon.eg/s?language=en_AE&k=jump+rope",
+    "meta": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=EG&media_type=all&q=jump+rope",
+    "ali": "https://www.alibaba.com/trade/search?SearchText=jump+rope"
+   }
+  },
+  {
    "term": "sports water bottle",
    "cat": "رياضة",
    "us": {
@@ -2040,6 +2097,25 @@
     "eg": "https://www.amazon.eg/s?language=en_AE&k=sports+water+bottle",
     "meta": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=EG&media_type=all&q=sports+water+bottle",
     "ali": "https://www.alibaba.com/trade/search?SearchText=sports+water+bottle"
+   }
+  },
+  {
+   "term": "steering wheel cover",
+   "cat": "السيارة",
+   "us": {
+    "units": 39200,
+    "badge_listings": 22,
+    "read": 24
+   },
+   "eg": null,
+   "partial": true,
+   "meta": null,
+   "ali": null,
+   "links": {
+    "us": "https://www.amazon.com/s?k=steering+wheel+cover",
+    "eg": "https://www.amazon.eg/s?language=en_AE&k=steering+wheel+cover",
+    "meta": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=EG&media_type=all&q=steering+wheel+cover",
+    "ali": "https://www.alibaba.com/trade/search?SearchText=steering+wheel+cover"
    }
   },
   {
