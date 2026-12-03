@@ -1772,6 +1772,20 @@
    "listings_with_badge": 23,
    "units_month_lower_bound": 40650,
    "fetched_at": "2026-12-02 23:01"
+  },
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=yoga+block",
+   "total_results": 183,
+   "total_is_floor": false,
+   "organic_listings_read": 24,
+   "median_reviews": 20.5,
+   "max_reviews": 1093,
+   "listings_over_500_reviews": 3,
+   "units_month_lower_bound": 250,
+   "top_title_word": "yoga",
+   "top_title_word_share": 0.33,
+   "fetched_at": "2026-12-03 17:25"
   }
  },
  "sports water bottle": {
@@ -1806,6 +1820,20 @@
    "listings_with_badge": 23,
    "units_month_lower_bound": 49000,
    "fetched_at": "2026-12-03 01:22"
+  },
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=jump+rope",
+   "total_results": 330,
+   "total_is_floor": false,
+   "organic_listings_read": 24,
+   "median_reviews": 42.5,
+   "max_reviews": 21224,
+   "listings_over_500_reviews": 7,
+   "units_month_lower_bound": 1550,
+   "top_title_word": "sportq",
+   "top_title_word_share": 0.25,
+   "fetched_at": "2026-12-03 17:25"
   }
  },
  "camping lantern": {
@@ -1816,6 +1844,20 @@
    "listings_with_badge": 23,
    "units_month_lower_bound": 184900,
    "fetched_at": "2026-12-03 01:22"
+  },
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=camping+lantern",
+   "total_results": 256,
+   "total_is_floor": false,
+   "organic_listings_read": 24,
+   "median_reviews": 12.0,
+   "max_reviews": 1333,
+   "listings_over_500_reviews": 2,
+   "units_month_lower_bound": 1000,
+   "top_title_word": "led",
+   "top_title_word_share": 0.21,
+   "fetched_at": "2026-12-03 17:25"
   }
  },
  "steering wheel cover": {
@@ -1826,6 +1868,20 @@
    "listings_with_badge": 22,
    "units_month_lower_bound": 39200,
    "fetched_at": "2026-12-03 01:23"
+  },
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=steering+wheel+cover",
+   "total_results": 50000,
+   "total_is_floor": true,
+   "organic_listings_read": 24,
+   "median_reviews": 86.5,
+   "max_reviews": 71355,
+   "listings_over_500_reviews": 6,
+   "units_month_lower_bound": 500,
+   "top_title_word": "car",
+   "top_title_word_share": 0.21,
+   "fetched_at": "2026-12-03 17:25"
   }
  },
  "car air freshener": {
@@ -1836,6 +1892,20 @@
    "listings_with_badge": 24,
    "units_month_lower_bound": 176850,
    "fetched_at": "2026-12-03 01:23"
+  },
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=car+air+freshener",
+   "total_results": 714,
+   "total_is_floor": false,
+   "organic_listings_read": 24,
+   "median_reviews": 171.0,
+   "max_reviews": 11142,
+   "listings_over_500_reviews": 9,
+   "units_month_lower_bound": 8550,
+   "top_title_word": "areon",
+   "top_title_word_share": 0.21,
+   "fetched_at": "2026-12-03 17:25"
   }
  },
  "bike phone mount": {
@@ -1846,6 +1916,20 @@
    "listings_with_badge": 20,
    "units_month_lower_bound": 39450,
    "fetched_at": "2026-12-03 03:29"
+  },
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=bike+phone+mount",
+   "total_results": 209,
+   "total_is_floor": false,
+   "organic_listings_read": 24,
+   "median_reviews": 12.0,
+   "max_reviews": 3392,
+   "listings_over_500_reviews": 1,
+   "units_month_lower_bound": 150,
+   "top_title_word": "joyroom",
+   "top_title_word_share": 0.17,
+   "fetched_at": "2026-12-03 17:25"
   }
  },
  "car seat cover": {
@@ -1856,6 +1940,20 @@
    "listings_with_badge": 23,
    "units_month_lower_bound": 66400,
    "fetched_at": "2026-12-03 03:29"
+  },
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=car+seat+cover",
+   "total_results": 169,
+   "total_is_floor": false,
+   "organic_listings_read": 24,
+   "median_reviews": 61.0,
+   "max_reviews": 8275,
+   "listings_over_500_reviews": 8,
+   "units_month_lower_bound": 0,
+   "top_title_word": "assafco",
+   "top_title_word_share": 0.25,
+   "fetched_at": "2026-12-03 17:25"
   }
  },
  "dash cam": {
@@ -1866,6 +1964,20 @@
    "listings_with_badge": 15,
    "units_month_lower_bound": 95500,
    "fetched_at": "2026-12-03 03:29"
+  },
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=dash+cam",
+   "total_results": 195,
+   "total_is_floor": false,
+   "organic_listings_read": 24,
+   "median_reviews": 140.0,
+   "max_reviews": 19553,
+   "listings_over_500_reviews": 9,
+   "units_month_lower_bound": 0,
+   "top_title_word": "70mai",
+   "top_title_word_share": 0.25,
+   "fetched_at": "2026-12-03 17:25"
   }
  },
  "tire inflator": {
@@ -1876,6 +1988,20 @@
    "listings_with_badge": 15,
    "units_month_lower_bound": 227000,
    "fetched_at": "2026-12-03 03:29"
+  },
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=tire+inflator",
+   "total_results": 472,
+   "total_is_floor": false,
+   "organic_listings_read": 24,
+   "median_reviews": 163.0,
+   "max_reviews": 24860,
+   "listings_over_500_reviews": 6,
+   "units_month_lower_bound": 1200,
+   "top_title_word": "total",
+   "top_title_word_share": 0.29,
+   "fetched_at": "2026-12-03 17:26"
   }
  },
  "baby monitor": {
@@ -1886,6 +2012,20 @@
    "listings_with_badge": 15,
    "units_month_lower_bound": 119100,
    "fetched_at": "2026-12-03 03:29"
+  },
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=baby+monitor",
+   "total_results": 117,
+   "total_is_floor": false,
+   "organic_listings_read": 24,
+   "median_reviews": 2010.5,
+   "max_reviews": 150891,
+   "listings_over_500_reviews": 16,
+   "units_month_lower_bound": 3300,
+   "top_title_word": "tapo",
+   "top_title_word_share": 0.21,
+   "fetched_at": "2026-12-03 17:26"
   }
  },
  "baby feeding bottle": {
@@ -1896,6 +2036,20 @@
    "listings_with_badge": 22,
    "units_month_lower_bound": 82000,
    "fetched_at": "2026-12-03 03:29"
+  },
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=baby+feeding+bottle",
+   "total_results": 832,
+   "total_is_floor": false,
+   "organic_listings_read": 24,
+   "median_reviews": 116.5,
+   "max_reviews": 3847,
+   "listings_over_500_reviews": 3,
+   "units_month_lower_bound": 1750,
+   "top_title_word": "bubbles",
+   "top_title_word_share": 0.46,
+   "fetched_at": "2026-12-03 17:26"
   }
  },
  "kids backpack": {
@@ -1906,6 +2060,20 @@
    "listings_with_badge": 23,
    "units_month_lower_bound": 19500,
    "fetched_at": "2026-12-03 03:30"
+  },
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=kids+backpack",
+   "total_results": 5000,
+   "total_is_floor": true,
+   "organic_listings_read": 24,
+   "median_reviews": 12.0,
+   "max_reviews": 4208,
+   "listings_over_500_reviews": 4,
+   "units_month_lower_bound": 200,
+   "top_title_word": "adidas",
+   "top_title_word_share": 0.33,
+   "fetched_at": "2026-12-03 17:26"
   }
  },
  "puzzle for kids": {
@@ -1916,6 +2084,20 @@
    "listings_with_badge": 23,
    "units_month_lower_bound": 291050,
    "fetched_at": "2026-12-03 03:30"
+  },
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=puzzle+for+kids",
+   "total_results": 2000,
+   "total_is_floor": true,
+   "organic_listings_read": 24,
+   "median_reviews": 13.5,
+   "max_reviews": 9685,
+   "listings_over_500_reviews": 4,
+   "units_month_lower_bound": 4900,
+   "top_title_word": "wooden",
+   "top_title_word_share": 0.25,
+   "fetched_at": "2026-12-03 17:26"
   }
  },
  "educational toys": {
@@ -1926,6 +2108,20 @@
    "listings_with_badge": 24,
    "units_month_lower_bound": 707000,
    "fetched_at": "2026-12-03 03:30"
+  },
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=educational+toys",
+   "total_results": 5000,
+   "total_is_floor": true,
+   "organic_listings_read": 24,
+   "median_reviews": 149.5,
+   "max_reviews": 9685,
+   "listings_over_500_reviews": 7,
+   "units_month_lower_bound": 8750,
+   "top_title_word": "kidszone",
+   "top_title_word_share": 0.12,
+   "fetched_at": "2026-12-03 17:26"
   }
  },
  "pet water fountain": {
@@ -1936,6 +2132,20 @@
    "listings_with_badge": 24,
    "units_month_lower_bound": 142900,
    "fetched_at": "2026-12-03 03:30"
+  },
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=pet+water+fountain",
+   "total_results": 152,
+   "total_is_floor": false,
+   "organic_listings_read": 24,
+   "median_reviews": 25.0,
+   "max_reviews": 21651,
+   "listings_over_500_reviews": 4,
+   "units_month_lower_bound": 100,
+   "top_title_word": "cat",
+   "top_title_word_share": 0.17,
+   "fetched_at": "2026-12-03 17:26"
   }
  },
  "cat scratching post": {
@@ -1946,6 +2156,20 @@
    "listings_with_badge": 22,
    "units_month_lower_bound": 88000,
    "fetched_at": "2026-12-03 03:30"
+  },
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=cat+scratching+post",
+   "total_results": 294,
+   "total_is_floor": false,
+   "organic_listings_read": 24,
+   "median_reviews": 249.0,
+   "max_reviews": 15181,
+   "listings_over_500_reviews": 11,
+   "units_month_lower_bound": 250,
+   "top_title_word": "cat",
+   "top_title_word_share": 0.33,
+   "fetched_at": "2026-12-03 17:26"
   }
  },
  "dog leash": {
@@ -1956,6 +2180,20 @@
    "listings_with_badge": 24,
    "units_month_lower_bound": 62800,
    "fetched_at": "2026-12-03 03:30"
+  },
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=dog+leash",
+   "total_results": 182,
+   "total_is_floor": false,
+   "organic_listings_read": 24,
+   "median_reviews": 16.5,
+   "max_reviews": 9227,
+   "listings_over_500_reviews": 3,
+   "units_month_lower_bound": 100,
+   "top_title_word": "dog",
+   "top_title_word_share": 0.33,
+   "fetched_at": "2026-12-03 17:26"
   }
  },
  "pet grooming glove": {
@@ -1966,6 +2204,20 @@
    "listings_with_badge": 23,
    "units_month_lower_bound": 47050,
    "fetched_at": "2026-12-03 03:30"
+  },
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=pet+grooming+glove",
+   "total_results": 622,
+   "total_is_floor": false,
+   "organic_listings_read": 24,
+   "median_reviews": 130.5,
+   "max_reviews": 5916,
+   "listings_over_500_reviews": 7,
+   "units_month_lower_bound": 300,
+   "top_title_word": "pet",
+   "top_title_word_share": 0.42,
+   "fetched_at": "2026-12-03 17:27"
   }
  },
  "desk lamp": {
@@ -1976,6 +2228,20 @@
    "listings_with_badge": 24,
    "units_month_lower_bound": 218050,
    "fetched_at": "2026-12-03 03:30"
+  },
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=desk+lamp",
+   "total_results": 5000,
+   "total_is_floor": true,
+   "organic_listings_read": 24,
+   "median_reviews": 350.0,
+   "max_reviews": 13067,
+   "listings_over_500_reviews": 11,
+   "units_month_lower_bound": 2000,
+   "top_title_word": "desk",
+   "top_title_word_share": 0.12,
+   "fetched_at": "2026-12-03 17:27"
   }
  },
  "office chair cushion": {
@@ -1986,6 +2252,20 @@
    "listings_with_badge": 22,
    "units_month_lower_bound": 121950,
    "fetched_at": "2026-12-03 03:31"
+  },
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=office+chair+cushion",
+   "total_results": 2000,
+   "total_is_floor": true,
+   "organic_listings_read": 24,
+   "median_reviews": 177.0,
+   "max_reviews": 100536,
+   "listings_over_500_reviews": 8,
+   "units_month_lower_bound": 1200,
+   "top_title_word": "medical",
+   "top_title_word_share": 0.12,
+   "fetched_at": "2026-12-03 17:27"
   }
  },
  "notebook planner": {
@@ -1996,6 +2276,20 @@
    "listings_with_badge": 24,
    "units_month_lower_bound": 128700,
    "fetched_at": "2026-12-03 03:31"
+  },
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=notebook+planner",
+   "total_results": 583,
+   "total_is_floor": false,
+   "organic_listings_read": 24,
+   "median_reviews": 13.0,
+   "max_reviews": 208,
+   "listings_over_500_reviews": 0,
+   "units_month_lower_bound": 1350,
+   "top_title_word": "ym",
+   "top_title_word_share": 0.17,
+   "fetched_at": "2026-12-03 17:27"
   }
  },
  "pen set": {
@@ -2006,6 +2300,20 @@
    "listings_with_badge": 23,
    "units_month_lower_bound": 404500,
    "fetched_at": "2026-12-03 03:31"
+  },
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=pen+set",
+   "total_results": 4000,
+   "total_is_floor": true,
+   "organic_listings_read": 24,
+   "median_reviews": 202.5,
+   "max_reviews": 1396,
+   "listings_over_500_reviews": 4,
+   "units_month_lower_bound": 9250,
+   "top_title_word": "prima",
+   "top_title_word_share": 0.17,
+   "fetched_at": "2026-12-03 17:27"
   }
  }
 }
