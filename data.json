@@ -1,6 +1,6 @@
 {
  "snapshot_date": "2026-12-03",
- "snapshot_time": "03:31 بتوقيت القاهرة",
+ "snapshot_time": "14:50 بتوقيت القاهرة",
  "source": "amazon.com و amazon.eg (صفحات البحث العامة)",
  "rows": [
   {
@@ -668,6 +668,35 @@
     "eg": "https://www.amazon.eg/s?language=en_AE&k=facial+roller",
     "meta": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=EG&media_type=all&q=facial+roller",
     "ali": "https://www.alibaba.com/trade/search?SearchText=facial+roller"
+   }
+  },
+  {
+   "term": "foam roller",
+   "cat": "رياضة",
+   "us": {
+    "units": 72550,
+    "badge_listings": 22,
+    "read": 24
+   },
+   "eg": {
+    "results": 1000,
+    "floor": true,
+    "median_reviews": 14.5,
+    "max_reviews": 31018,
+    "over500": 7,
+    "read": 24,
+    "units": 650,
+    "title_word": "foam",
+    "title_word_share": 0.29
+   },
+   "partial": false,
+   "meta": null,
+   "ali": null,
+   "links": {
+    "us": "https://www.amazon.com/s?k=foam+roller",
+    "eg": "https://www.amazon.eg/s?language=en_AE&k=foam+roller",
+    "meta": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=EG&media_type=all&q=foam+roller",
+    "ali": "https://www.alibaba.com/trade/search?SearchText=foam+roller"
    }
   },
   {
@@ -1599,6 +1628,35 @@
    }
   },
   {
+   "term": "sports water bottle",
+   "cat": "رياضة",
+   "us": {
+    "units": 133000,
+    "badge_listings": 23,
+    "read": 24
+   },
+   "eg": {
+    "results": 5000,
+    "floor": true,
+    "median_reviews": 222.5,
+    "max_reviews": 4004,
+    "over500": 6,
+    "read": 24,
+    "units": 4050,
+    "title_word": "sports",
+    "title_word_share": 0.21
+   },
+   "partial": false,
+   "meta": null,
+   "ali": null,
+   "links": {
+    "us": "https://www.amazon.com/s?k=sports+water+bottle",
+    "eg": "https://www.amazon.eg/s?language=en_AE&k=sports+water+bottle",
+    "meta": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=EG&media_type=all&q=sports+water+bottle",
+    "ali": "https://www.alibaba.com/trade/search?SearchText=sports+water+bottle"
+   }
+  },
+  {
    "term": "sunglasses",
    "cat": "موضة",
    "us": {
@@ -2214,25 +2272,6 @@
    }
   },
   {
-   "term": "foam roller",
-   "cat": "رياضة",
-   "us": {
-    "units": 72550,
-    "badge_listings": 22,
-    "read": 24
-   },
-   "eg": null,
-   "partial": true,
-   "meta": null,
-   "ali": null,
-   "links": {
-    "us": "https://www.amazon.com/s?k=foam+roller",
-    "eg": "https://www.amazon.eg/s?language=en_AE&k=foam+roller",
-    "meta": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=EG&media_type=all&q=foam+roller",
-    "ali": "https://www.alibaba.com/trade/search?SearchText=foam+roller"
-   }
-  },
-  {
    "term": "jump rope",
    "cat": "رياضة",
    "us": {
@@ -2382,25 +2421,6 @@
     "eg": "https://www.amazon.eg/s?language=en_AE&k=puzzle+for+kids",
     "meta": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=EG&media_type=all&q=puzzle+for+kids",
     "ali": "https://www.alibaba.com/trade/search?SearchText=puzzle+for+kids"
-   }
-  },
-  {
-   "term": "sports water bottle",
-   "cat": "رياضة",
-   "us": {
-    "units": 133000,
-    "badge_listings": 23,
-    "read": 24
-   },
-   "eg": null,
-   "partial": true,
-   "meta": null,
-   "ali": null,
-   "links": {
-    "us": "https://www.amazon.com/s?k=sports+water+bottle",
-    "eg": "https://www.amazon.eg/s?language=en_AE&k=sports+water+bottle",
-    "meta": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=EG&media_type=all&q=sports+water+bottle",
-    "ali": "https://www.alibaba.com/trade/search?SearchText=sports+water+bottle"
    }
   },
   {

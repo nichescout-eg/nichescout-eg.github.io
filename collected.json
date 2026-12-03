@@ -1748,6 +1748,20 @@
    "listings_with_badge": 22,
    "units_month_lower_bound": 72550,
    "fetched_at": "2026-12-02 23:01"
+  },
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=foam+roller",
+   "total_results": 1000,
+   "total_is_floor": true,
+   "organic_listings_read": 24,
+   "median_reviews": 14.5,
+   "max_reviews": 31018,
+   "listings_over_500_reviews": 7,
+   "units_month_lower_bound": 650,
+   "top_title_word": "foam",
+   "top_title_word_share": 0.29,
+   "fetched_at": "2026-12-03 14:50"
   }
  },
  "yoga block": {
@@ -1768,6 +1782,20 @@
    "listings_with_badge": 23,
    "units_month_lower_bound": 133000,
    "fetched_at": "2026-12-02 23:01"
+  },
+  "eg": {
+   "status": "OK",
+   "url": "https://www.amazon.eg/s?language=en_AE&k=sports+water+bottle",
+   "total_results": 5000,
+   "total_is_floor": true,
+   "organic_listings_read": 24,
+   "median_reviews": 222.5,
+   "max_reviews": 4004,
+   "listings_over_500_reviews": 6,
+   "units_month_lower_bound": 4050,
+   "top_title_word": "sports",
+   "top_title_word_share": 0.21,
+   "fetched_at": "2026-12-03 14:50"
   }
  },
  "jump rope": {
