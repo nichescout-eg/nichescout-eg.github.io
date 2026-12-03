@@ -1,6 +1,6 @@
 {
  "snapshot_date": "2026-12-03",
- "snapshot_time": "01:23 بتوقيت القاهرة",
+ "snapshot_time": "03:31 بتوقيت القاهرة",
  "source": "amazon.com و amazon.eg (صفحات البحث العامة)",
  "rows": [
   {
@@ -2005,6 +2005,63 @@
    }
   },
   {
+   "term": "baby feeding bottle",
+   "cat": "أطفال",
+   "us": {
+    "units": 82000,
+    "badge_listings": 22,
+    "read": 24
+   },
+   "eg": null,
+   "partial": true,
+   "meta": null,
+   "ali": null,
+   "links": {
+    "us": "https://www.amazon.com/s?k=baby+feeding+bottle",
+    "eg": "https://www.amazon.eg/s?language=en_AE&k=baby+feeding+bottle",
+    "meta": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=EG&media_type=all&q=baby+feeding+bottle",
+    "ali": "https://www.alibaba.com/trade/search?SearchText=baby+feeding+bottle"
+   }
+  },
+  {
+   "term": "baby monitor",
+   "cat": "أطفال",
+   "us": {
+    "units": 119100,
+    "badge_listings": 15,
+    "read": 16
+   },
+   "eg": null,
+   "partial": true,
+   "meta": null,
+   "ali": null,
+   "links": {
+    "us": "https://www.amazon.com/s?k=baby+monitor",
+    "eg": "https://www.amazon.eg/s?language=en_AE&k=baby+monitor",
+    "meta": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=EG&media_type=all&q=baby+monitor",
+    "ali": "https://www.alibaba.com/trade/search?SearchText=baby+monitor"
+   }
+  },
+  {
+   "term": "bike phone mount",
+   "cat": "السيارة",
+   "us": {
+    "units": 39450,
+    "badge_listings": 20,
+    "read": 24
+   },
+   "eg": null,
+   "partial": true,
+   "meta": null,
+   "ali": null,
+   "links": {
+    "us": "https://www.amazon.com/s?k=bike+phone+mount",
+    "eg": "https://www.amazon.eg/s?language=en_AE&k=bike+phone+mount",
+    "meta": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=EG&media_type=all&q=bike+phone+mount",
+    "ali": "https://www.alibaba.com/trade/search?SearchText=bike+phone+mount"
+   }
+  },
+  {
    "term": "camping lantern",
    "cat": "رحلات",
    "us": {
@@ -2040,6 +2097,120 @@
     "eg": "https://www.amazon.eg/s?language=en_AE&k=car+air+freshener",
     "meta": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=EG&media_type=all&q=car+air+freshener",
     "ali": "https://www.alibaba.com/trade/search?SearchText=car+air+freshener"
+   }
+  },
+  {
+   "term": "car seat cover",
+   "cat": "السيارة",
+   "us": {
+    "units": 66400,
+    "badge_listings": 23,
+    "read": 24
+   },
+   "eg": null,
+   "partial": true,
+   "meta": null,
+   "ali": null,
+   "links": {
+    "us": "https://www.amazon.com/s?k=car+seat+cover",
+    "eg": "https://www.amazon.eg/s?language=en_AE&k=car+seat+cover",
+    "meta": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=EG&media_type=all&q=car+seat+cover",
+    "ali": "https://www.alibaba.com/trade/search?SearchText=car+seat+cover"
+   }
+  },
+  {
+   "term": "cat scratching post",
+   "cat": "حيوانات أليفة",
+   "us": {
+    "units": 88000,
+    "badge_listings": 22,
+    "read": 24
+   },
+   "eg": null,
+   "partial": true,
+   "meta": null,
+   "ali": null,
+   "links": {
+    "us": "https://www.amazon.com/s?k=cat+scratching+post",
+    "eg": "https://www.amazon.eg/s?language=en_AE&k=cat+scratching+post",
+    "meta": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=EG&media_type=all&q=cat+scratching+post",
+    "ali": "https://www.alibaba.com/trade/search?SearchText=cat+scratching+post"
+   }
+  },
+  {
+   "term": "dash cam",
+   "cat": "السيارة",
+   "us": {
+    "units": 95500,
+    "badge_listings": 15,
+    "read": 16
+   },
+   "eg": null,
+   "partial": true,
+   "meta": null,
+   "ali": null,
+   "links": {
+    "us": "https://www.amazon.com/s?k=dash+cam",
+    "eg": "https://www.amazon.eg/s?language=en_AE&k=dash+cam",
+    "meta": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=EG&media_type=all&q=dash+cam",
+    "ali": "https://www.alibaba.com/trade/search?SearchText=dash+cam"
+   }
+  },
+  {
+   "term": "desk lamp",
+   "cat": "المنزل",
+   "us": {
+    "units": 218050,
+    "badge_listings": 24,
+    "read": 24
+   },
+   "eg": null,
+   "partial": true,
+   "meta": null,
+   "ali": null,
+   "links": {
+    "us": "https://www.amazon.com/s?k=desk+lamp",
+    "eg": "https://www.amazon.eg/s?language=en_AE&k=desk+lamp",
+    "meta": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=EG&media_type=all&q=desk+lamp",
+    "ali": "https://www.alibaba.com/trade/search?SearchText=desk+lamp"
+   }
+  },
+  {
+   "term": "dog leash",
+   "cat": "حيوانات أليفة",
+   "us": {
+    "units": 62800,
+    "badge_listings": 24,
+    "read": 24
+   },
+   "eg": null,
+   "partial": true,
+   "meta": null,
+   "ali": null,
+   "links": {
+    "us": "https://www.amazon.com/s?k=dog+leash",
+    "eg": "https://www.amazon.eg/s?language=en_AE&k=dog+leash",
+    "meta": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=EG&media_type=all&q=dog+leash",
+    "ali": "https://www.alibaba.com/trade/search?SearchText=dog+leash"
+   }
+  },
+  {
+   "term": "educational toys",
+   "cat": "أطفال",
+   "us": {
+    "units": 707000,
+    "badge_listings": 24,
+    "read": 24
+   },
+   "eg": null,
+   "partial": true,
+   "meta": null,
+   "ali": null,
+   "links": {
+    "us": "https://www.amazon.com/s?k=educational+toys",
+    "eg": "https://www.amazon.eg/s?language=en_AE&k=educational+toys",
+    "meta": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=EG&media_type=all&q=educational+toys",
+    "ali": "https://www.alibaba.com/trade/search?SearchText=educational+toys"
    }
   },
   {
@@ -2081,6 +2252,139 @@
    }
   },
   {
+   "term": "kids backpack",
+   "cat": "أطفال",
+   "us": {
+    "units": 19500,
+    "badge_listings": 23,
+    "read": 24
+   },
+   "eg": null,
+   "partial": true,
+   "meta": null,
+   "ali": null,
+   "links": {
+    "us": "https://www.amazon.com/s?k=kids+backpack",
+    "eg": "https://www.amazon.eg/s?language=en_AE&k=kids+backpack",
+    "meta": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=EG&media_type=all&q=kids+backpack",
+    "ali": "https://www.alibaba.com/trade/search?SearchText=kids+backpack"
+   }
+  },
+  {
+   "term": "notebook planner",
+   "cat": "مكتب",
+   "us": {
+    "units": 128700,
+    "badge_listings": 24,
+    "read": 24
+   },
+   "eg": null,
+   "partial": true,
+   "meta": null,
+   "ali": null,
+   "links": {
+    "us": "https://www.amazon.com/s?k=notebook+planner",
+    "eg": "https://www.amazon.eg/s?language=en_AE&k=notebook+planner",
+    "meta": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=EG&media_type=all&q=notebook+planner",
+    "ali": "https://www.alibaba.com/trade/search?SearchText=notebook+planner"
+   }
+  },
+  {
+   "term": "office chair cushion",
+   "cat": "المنزل",
+   "us": {
+    "units": 121950,
+    "badge_listings": 22,
+    "read": 24
+   },
+   "eg": null,
+   "partial": true,
+   "meta": null,
+   "ali": null,
+   "links": {
+    "us": "https://www.amazon.com/s?k=office+chair+cushion",
+    "eg": "https://www.amazon.eg/s?language=en_AE&k=office+chair+cushion",
+    "meta": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=EG&media_type=all&q=office+chair+cushion",
+    "ali": "https://www.alibaba.com/trade/search?SearchText=office+chair+cushion"
+   }
+  },
+  {
+   "term": "pen set",
+   "cat": "مكتب",
+   "us": {
+    "units": 404500,
+    "badge_listings": 23,
+    "read": 24
+   },
+   "eg": null,
+   "partial": true,
+   "meta": null,
+   "ali": null,
+   "links": {
+    "us": "https://www.amazon.com/s?k=pen+set",
+    "eg": "https://www.amazon.eg/s?language=en_AE&k=pen+set",
+    "meta": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=EG&media_type=all&q=pen+set",
+    "ali": "https://www.alibaba.com/trade/search?SearchText=pen+set"
+   }
+  },
+  {
+   "term": "pet grooming glove",
+   "cat": "حيوانات أليفة",
+   "us": {
+    "units": 47050,
+    "badge_listings": 23,
+    "read": 24
+   },
+   "eg": null,
+   "partial": true,
+   "meta": null,
+   "ali": null,
+   "links": {
+    "us": "https://www.amazon.com/s?k=pet+grooming+glove",
+    "eg": "https://www.amazon.eg/s?language=en_AE&k=pet+grooming+glove",
+    "meta": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=EG&media_type=all&q=pet+grooming+glove",
+    "ali": "https://www.alibaba.com/trade/search?SearchText=pet+grooming+glove"
+   }
+  },
+  {
+   "term": "pet water fountain",
+   "cat": "حيوانات أليفة",
+   "us": {
+    "units": 142900,
+    "badge_listings": 24,
+    "read": 24
+   },
+   "eg": null,
+   "partial": true,
+   "meta": null,
+   "ali": null,
+   "links": {
+    "us": "https://www.amazon.com/s?k=pet+water+fountain",
+    "eg": "https://www.amazon.eg/s?language=en_AE&k=pet+water+fountain",
+    "meta": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=EG&media_type=all&q=pet+water+fountain",
+    "ali": "https://www.alibaba.com/trade/search?SearchText=pet+water+fountain"
+   }
+  },
+  {
+   "term": "puzzle for kids",
+   "cat": "أطفال",
+   "us": {
+    "units": 291050,
+    "badge_listings": 23,
+    "read": 24
+   },
+   "eg": null,
+   "partial": true,
+   "meta": null,
+   "ali": null,
+   "links": {
+    "us": "https://www.amazon.com/s?k=puzzle+for+kids",
+    "eg": "https://www.amazon.eg/s?language=en_AE&k=puzzle+for+kids",
+    "meta": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=EG&media_type=all&q=puzzle+for+kids",
+    "ali": "https://www.alibaba.com/trade/search?SearchText=puzzle+for+kids"
+   }
+  },
+  {
    "term": "sports water bottle",
    "cat": "رياضة",
    "us": {
@@ -2116,6 +2420,25 @@
     "eg": "https://www.amazon.eg/s?language=en_AE&k=steering+wheel+cover",
     "meta": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=EG&media_type=all&q=steering+wheel+cover",
     "ali": "https://www.alibaba.com/trade/search?SearchText=steering+wheel+cover"
+   }
+  },
+  {
+   "term": "tire inflator",
+   "cat": "السيارة",
+   "us": {
+    "units": 227000,
+    "badge_listings": 15,
+    "read": 16
+   },
+   "eg": null,
+   "partial": true,
+   "meta": null,
+   "ali": null,
+   "links": {
+    "us": "https://www.amazon.com/s?k=tire+inflator",
+    "eg": "https://www.amazon.eg/s?language=en_AE&k=tire+inflator",
+    "meta": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=EG&media_type=all&q=tire+inflator",
+    "ali": "https://www.alibaba.com/trade/search?SearchText=tire+inflator"
    }
   },
   {

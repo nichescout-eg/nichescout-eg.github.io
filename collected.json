@@ -1809,5 +1809,175 @@
    "units_month_lower_bound": 176850,
    "fetched_at": "2026-12-03 01:23"
   }
+ },
+ "bike phone mount": {
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=bike+phone+mount",
+   "organic_listings_read": 24,
+   "listings_with_badge": 20,
+   "units_month_lower_bound": 39450,
+   "fetched_at": "2026-12-03 03:29"
+  }
+ },
+ "car seat cover": {
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=car+seat+cover",
+   "organic_listings_read": 24,
+   "listings_with_badge": 23,
+   "units_month_lower_bound": 66400,
+   "fetched_at": "2026-12-03 03:29"
+  }
+ },
+ "dash cam": {
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=dash+cam",
+   "organic_listings_read": 16,
+   "listings_with_badge": 15,
+   "units_month_lower_bound": 95500,
+   "fetched_at": "2026-12-03 03:29"
+  }
+ },
+ "tire inflator": {
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=tire+inflator",
+   "organic_listings_read": 16,
+   "listings_with_badge": 15,
+   "units_month_lower_bound": 227000,
+   "fetched_at": "2026-12-03 03:29"
+  }
+ },
+ "baby monitor": {
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=baby+monitor",
+   "organic_listings_read": 16,
+   "listings_with_badge": 15,
+   "units_month_lower_bound": 119100,
+   "fetched_at": "2026-12-03 03:29"
+  }
+ },
+ "baby feeding bottle": {
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=baby+feeding+bottle",
+   "organic_listings_read": 24,
+   "listings_with_badge": 22,
+   "units_month_lower_bound": 82000,
+   "fetched_at": "2026-12-03 03:29"
+  }
+ },
+ "kids backpack": {
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=kids+backpack",
+   "organic_listings_read": 24,
+   "listings_with_badge": 23,
+   "units_month_lower_bound": 19500,
+   "fetched_at": "2026-12-03 03:30"
+  }
+ },
+ "puzzle for kids": {
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=puzzle+for+kids",
+   "organic_listings_read": 24,
+   "listings_with_badge": 23,
+   "units_month_lower_bound": 291050,
+   "fetched_at": "2026-12-03 03:30"
+  }
+ },
+ "educational toys": {
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=educational+toys",
+   "organic_listings_read": 24,
+   "listings_with_badge": 24,
+   "units_month_lower_bound": 707000,
+   "fetched_at": "2026-12-03 03:30"
+  }
+ },
+ "pet water fountain": {
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=pet+water+fountain",
+   "organic_listings_read": 24,
+   "listings_with_badge": 24,
+   "units_month_lower_bound": 142900,
+   "fetched_at": "2026-12-03 03:30"
+  }
+ },
+ "cat scratching post": {
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=cat+scratching+post",
+   "organic_listings_read": 24,
+   "listings_with_badge": 22,
+   "units_month_lower_bound": 88000,
+   "fetched_at": "2026-12-03 03:30"
+  }
+ },
+ "dog leash": {
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=dog+leash",
+   "organic_listings_read": 24,
+   "listings_with_badge": 24,
+   "units_month_lower_bound": 62800,
+   "fetched_at": "2026-12-03 03:30"
+  }
+ },
+ "pet grooming glove": {
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=pet+grooming+glove",
+   "organic_listings_read": 24,
+   "listings_with_badge": 23,
+   "units_month_lower_bound": 47050,
+   "fetched_at": "2026-12-03 03:30"
+  }
+ },
+ "desk lamp": {
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=desk+lamp",
+   "organic_listings_read": 24,
+   "listings_with_badge": 24,
+   "units_month_lower_bound": 218050,
+   "fetched_at": "2026-12-03 03:30"
+  }
+ },
+ "office chair cushion": {
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=office+chair+cushion",
+   "organic_listings_read": 24,
+   "listings_with_badge": 22,
+   "units_month_lower_bound": 121950,
+   "fetched_at": "2026-12-03 03:31"
+  }
+ },
+ "notebook planner": {
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=notebook+planner",
+   "organic_listings_read": 24,
+   "listings_with_badge": 24,
+   "units_month_lower_bound": 128700,
+   "fetched_at": "2026-12-03 03:31"
+  }
+ },
+ "pen set": {
+  "us": {
+   "status": "OK",
+   "url": "https://www.amazon.com/s?k=pen+set",
+   "organic_listings_read": 24,
+   "listings_with_badge": 23,
+   "units_month_lower_bound": 404500,
+   "fetched_at": "2026-12-03 03:31"
+  }
  }
 }
